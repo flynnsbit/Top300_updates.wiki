@@ -1,5 +1,5 @@
 # Original List:
-```ini
+```txt
 1830 Railroads and Robber Barons (1995)
 1869 (1992)
 2400 AD (1988)
@@ -303,7 +303,8 @@ Zork III - The Dungeon Master (1982)
 ```
 
 # Remove:
-`Fallout
+```txt
+Fallout
 Discworld 2
 4D Prince of Persia
 Arkanoid II
@@ -312,7 +313,6 @@ Chessmaster 2000
 Constructor
 The Incredible Machines 1-2
 King's Quest I - Quest for the Crown VGA (1990)
-
 Lion King, The (1994)
 NASCAR Racing 1 and 2
 Star Trek - Judgement Rites CD (1993)
@@ -320,7 +320,8 @@ Mortal Kombat Trilogy (1997)
 Mario and Luigi (2001)
 Oddworld - Abe's Oddysee (1997)
 Super Mario World DX (2002)
-`
+```
 # Add:
-`Space Hulk
-`
+```txt
+Space Hulk
+```
