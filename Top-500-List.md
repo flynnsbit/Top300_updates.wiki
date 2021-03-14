@@ -335,6 +335,7 @@ Broken Sword (aka Circle of Blood)
 Bumpy's Arcade Fantasy 
 Chuck Yeager's Air Combat  
 Civilization
+Crazy Cars 3
 CyberMage: Darklight Awakening
 Darklands
 Deathtrack
