@@ -17,6 +17,7 @@ Darklands
 Das Boot
 Deathtrack
 Dungeon Hack
+Gods
 Gunship 2000
 Hardball III
 Legends of Valour
