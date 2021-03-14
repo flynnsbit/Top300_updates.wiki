@@ -327,7 +327,6 @@ Super Mario World DX (2002)
 ```
 # Add:
 ```txt
-688 Attack Sub
 Autoduel
 Armored Fist
 B-17 Flying Fortress
@@ -338,6 +337,7 @@ Civilization
 Crazy Cars 3
 CyberMage: Darklight Awakening
 Darklands
+Das Boot
 Deathtrack
 Dungeon Hack
 Gunship 2000
@@ -351,7 +351,6 @@ Omega (Origin)
 Pinball Dreams
 Pirates! Gold
 Privateer 2: The Darkening (may not be possible)
-Railroad Tycoon
 Robinson's Requiem
 Sid Meier's Colonization
 Slicks 'n' Slide
