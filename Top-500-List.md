@@ -327,22 +327,27 @@ Super Mario World DX (2002)
 ```
 # Add:
 ```txt
+Autoduel
 B-17 Flying Fortress
 Bumpy's Arcade Fantasy   
 Civilization
+Darklands
 Dungeon Hack
 Gunship 2000
 Lost Vikings 2
 Master of Magic
 Menzoberranzan
+Omega (Origin)
 Pirates! Gold
 Sid Meier's Colonization
 Space Hulk
+Space Rogue
 Street Rod
 Street Rod 2
 Test Drive 2 - The Duel
 The Bard's Tale I,II,III
 Xenon 1 & 2
+Windwalker
 Zool 1 & 2
 
 ```
