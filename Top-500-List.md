@@ -328,18 +328,25 @@ Super Mario World DX (2002)
 # Add:
 ```txt
 Autoduel
+Armored Fist
 B-17 Flying Fortress
 Broken Sword (aka Circle of Blood)
 Bumpy's Arcade Fantasy   
 Civilization
+CyberMage: Darklight Awakening
 Darklands
 Dungeon Hack
 Gunship 2000
+Legends of Valour
 Lost Vikings 2
 Master of Magic
+MegaTraveller 1: The Zhodani Conspiracy
+MegaTraveller 2: Quest for the Ancients
 Menzoberranzan
 Omega (Origin)
 Pirates! Gold
+Privateer 2: The Darkening (may not be possible)
+Robinson's Requiem
 Sid Meier's Colonization
 Space Hulk
 Space Rogue
@@ -347,6 +354,7 @@ Street Rod
 Street Rod 2
 Test Drive 2 - The Duel
 The Bard's Tale I,II,III
+Times of Lore
 Xenon 1 & 2
 Windwalker
 Zool 1 & 2
