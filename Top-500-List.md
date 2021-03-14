@@ -1,3 +1,64 @@
+
+# Add:
+```txt
+688 Attack Sub
+Alien Legacy
+Autoduel
+Armored Fist
+B-17 Flying Fortress
+Broken Sword (aka Circle of Blood)
+Bumpy's Arcade Fantasy
+Car and Driver 
+Chuck Yeager's Air Combat  
+Civilization
+Crazy Cars 3
+CyberMage: Darklight Awakening
+Darklands
+Das Boot
+Deathtrack
+Dungeon Hack
+Gunship 2000
+Hardball III
+Legends of Valour
+Lost Vikings 2
+Maniac Mansion
+Master of Magic
+MegaTraveller 1: The Zhodani Conspiracy
+MegaTraveller 2: Quest for the Ancients
+Menzoberranzan
+Omega (Origin)
+Pinball Dreams
+Pirates! Gold
+Privateer 2: The Darkening (may not be possible)
+Quarantine
+Raptor: Call of the Shadows
+Robinson's Requiem
+Sid Meier's Colonization
+Slicks 'n' Slide
+Solar Winds: The Escape 
+Space Hulk
+Space Rogue
+Street Racer (Test first)
+Street Rod
+Street Rod 2
+Stunt Island
+SubWar 2050
+Test Drive 2 - The Duel
+The Bard's Tale I,II,III
+The Cycles: International Grand Prix Racing
+Track Attack (Test First)
+Times of Lore
+Xenon 1 & 2
+Wacky Wheels
+Windwalker
+Winter Olympics
+Wreckin Crew (Test First)
+Zak McKracken and the Alien Mindbenders
+Zool 1 & 2
+
+```
+
+
 # Original List:
 ```txt
 
@@ -323,62 +384,5 @@ Mortal Kombat Trilogy (1997)
 Mario and Luigi (2001)
 Oddworld - Abe's Oddysee (1997)
 Super Mario World DX (2002)
-
-```
-# Add:
-```txt
-688 Attack Sub
-Alien Legacy
-Autoduel
-Armored Fist
-B-17 Flying Fortress
-Broken Sword (aka Circle of Blood)
-Bumpy's Arcade Fantasy
-Car and Driver 
-Chuck Yeager's Air Combat  
-Civilization
-Crazy Cars 3
-CyberMage: Darklight Awakening
-Darklands
-Das Boot
-Deathtrack
-Dungeon Hack
-Gunship 2000
-Hardball III
-Legends of Valour
-Lost Vikings 2
-Maniac Mansion
-Master of Magic
-MegaTraveller 1: The Zhodani Conspiracy
-MegaTraveller 2: Quest for the Ancients
-Menzoberranzan
-Omega (Origin)
-Pinball Dreams
-Pirates! Gold
-Privateer 2: The Darkening (may not be possible)
-Quarantine
-Raptor: Call of the Shadows
-Robinson's Requiem
-Sid Meier's Colonization
-Slicks 'n' Slide
-Space Hulk
-Space Rogue
-Street Racer (Test first)
-Street Rod
-Street Rod 2
-Stunt Island
-SubWar 2050
-Test Drive 2 - The Duel
-The Bard's Tale I,II,III
-The Cycles: International Grand Prix Racing
-Track Attack (Test First)
-Times of Lore
-Xenon 1 & 2
-Wacky Wheels
-Windwalker
-Winter Olympics
-Wreckin Crew (Test First)
-Zak McKracken and the Alien Mindbenders
-Zool 1 & 2
 
 ```
