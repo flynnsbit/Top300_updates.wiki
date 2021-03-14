@@ -341,7 +341,7 @@ Das Boot
 Deathtrack
 Dungeon Hack
 Gunship 2000
-Hardball
+Hardball III
 Legends of Valour
 Lost Vikings 2
 Master of Magic
