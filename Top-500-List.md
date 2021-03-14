@@ -10,6 +10,7 @@ B-17 Flying Fortress
 Broken Sword (aka Circle of Blood)
 Bumpy's Arcade Fantasy
 Car and Driver 
+Castles
 Chuck Yeager's Air Combat  
 Civilization
 Crazy Cars 3
