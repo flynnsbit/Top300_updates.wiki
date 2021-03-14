@@ -60,13 +60,13 @@ Test Drive 2 - The Duel
 The Bard's Tale I,II,III
 The Cycles: International Grand Prix Racing
 The Games: Summer Challenge
+The Games: Winter Challenge
 Track Attack (Test First)
 Times of Lore
 Xenon 1
 Xenon 2
 Wacky Wheels
 Windwalker
-Winter Olympics
 Wreckin Crew (Test First)
 Zak McKracken and the Alien Mindbenders
 Zone 66
