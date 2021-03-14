@@ -372,6 +372,7 @@ The Bard's Tale I,II,III
 The Cycles: International Grand Prix Racing
 Times of Lore
 Xenon 1 & 2
+Wacky Wheels
 Windwalker
 Winter Olympics
 Wreckin Crew (Test First)
