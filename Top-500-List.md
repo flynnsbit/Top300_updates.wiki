@@ -350,6 +350,7 @@ Omega (Origin)
 Pinball Dreams
 Pirates! Gold
 Privateer 2: The Darkening (may not be possible)
+Railroad Tycoon
 Robinson's Requiem
 Sid Meier's Colonization
 Slicks 'n' Slide
