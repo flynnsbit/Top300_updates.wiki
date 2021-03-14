@@ -4,6 +4,7 @@
 11th Hour
 4D Sports Boxing
 688 Attack Sub
+A-10 Tank Killer
 Alien Legacy
 Autoduel
 Armored Fist
