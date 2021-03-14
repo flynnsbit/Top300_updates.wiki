@@ -355,6 +355,7 @@ Omega (Origin)
 Pinball Dreams
 Pirates! Gold
 Privateer 2: The Darkening (may not be possible)
+Quarantine
 Raptor: Call of the Shadows
 Robinson's Requiem
 Sid Meier's Colonization
