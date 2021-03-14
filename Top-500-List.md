@@ -20,6 +20,7 @@ Dungeon Hack
 Gods
 Gunship 2000
 Hardball III
+It Came from the Desert 
 Legends of Valour
 Lost Vikings 2
 Maniac Mansion
