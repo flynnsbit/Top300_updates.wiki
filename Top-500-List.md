@@ -327,7 +327,9 @@ Super Mario World DX (2002)
 ```
 # Add:
 ```txt
+B-17 Flying Fortress
 Civilization
+Gunship 2000
 Space Hulk
 Lost Vikings 2
 Xenon 1 & 2
