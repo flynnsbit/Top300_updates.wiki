@@ -327,11 +327,13 @@ Super Mario World DX (2002)
 ```
 # Add:
 ```txt
+4x4 Offroad racing
 Autoduel
 Armored Fist
 B-17 Flying Fortress
 Broken Sword (aka Circle of Blood)
-Bumpy's Arcade Fantasy   
+Bumpy's Arcade Fantasy 
+Chuck Yeager's Air Combat  
 Civilization
 CyberMage: Darklight Awakening
 Darklands
