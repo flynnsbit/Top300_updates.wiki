@@ -328,6 +328,7 @@ Super Mario World DX (2002)
 # Add:
 ```txt
 688 Attack Sub
+Alien Legacy
 Autoduel
 Armored Fist
 B-17 Flying Fortress
