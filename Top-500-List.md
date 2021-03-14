@@ -331,5 +331,7 @@ Civilization
 Space Hulk
 Lost Vikings 2
 Xenon 1 & 2
+Street Rod
+Street Rod 2
 
 ```
