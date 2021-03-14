@@ -346,6 +346,7 @@ MegaTraveller 1: The Zhodani Conspiracy
 MegaTraveller 2: Quest for the Ancients
 Menzoberranzan
 Omega (Origin)
+Pinball Dreams
 Pirates! Gold
 Privateer 2: The Darkening (may not be possible)
 Robinson's Requiem
