@@ -16,10 +16,12 @@ CyberMage: Darklight Awakening
 Darklands
 Das Boot
 Deathtrack
+Dreamweb
 Dungeon Hack
 Gods
 Gunship 2000
 Hardball III
+I Have No Mouth, and I Must Scream
 It Came from the Desert 
 Legends of Valour
 Lost Vikings 2
