@@ -335,5 +335,6 @@ Lost Vikings 2
 Xenon 1 & 2
 Street Rod
 Street Rod 2
+Test Drive 2 - The Duel
 
 ```
