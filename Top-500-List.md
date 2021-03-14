@@ -329,6 +329,7 @@ Super Mario World DX (2002)
 ```txt
 Autoduel
 B-17 Flying Fortress
+Broken Sword (aka Circle of Blood)
 Bumpy's Arcade Fantasy   
 Civilization
 Darklands
