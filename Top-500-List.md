@@ -332,14 +332,14 @@ Bumpy's Arcade Fantasy
 Civilization
 Dungeon Hack
 Gunship 2000
-Space Hulk
 Lost Vikings 2
 Master of Magic
-Xenon 1 & 2
+Pirates! Gold
+Sid Meier's Colonization
+Space Hulk
 Street Rod
 Street Rod 2
-Sid Meier's Colonization
 Test Drive 2 - The Duel
-
+Xenon 1 & 2
 
 ```
