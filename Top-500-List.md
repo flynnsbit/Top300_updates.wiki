@@ -362,6 +362,7 @@ Sid Meier's Colonization
 Slicks 'n' Slide
 Space Hulk
 Space Rogue
+Street Racer (Test first)
 Street Rod
 Street Rod 2
 Stunt Island
@@ -373,7 +374,7 @@ Times of Lore
 Xenon 1 & 2
 Windwalker
 Winter Olympics
-Wreckin Crew
+Wreckin Crew (Test First)
 Zak McKracken and the Alien Mindbenders
 Zool 1 & 2
 
