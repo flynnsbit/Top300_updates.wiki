@@ -33,6 +33,7 @@ Master of Magic
 MegaTraveller 1: The Zhodani Conspiracy
 MegaTraveller 2: Quest for the Ancients
 Menzoberranzan
+Might and Magic III - The Isles of Terra
 Omega (Origin)
 Pinball Dreams
 Pirates! Gold
