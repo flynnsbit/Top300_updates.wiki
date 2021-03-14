@@ -332,9 +332,11 @@ Civilization
 Gunship 2000
 Space Hulk
 Lost Vikings 2
+Master of Magic
 Xenon 1 & 2
 Street Rod
 Street Rod 2
+Sid Meier's Colonization
 Test Drive 2 - The Duel
 
 ```
