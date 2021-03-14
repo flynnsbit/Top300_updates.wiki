@@ -341,6 +341,7 @@ Space Hulk
 Street Rod
 Street Rod 2
 Test Drive 2 - The Duel
+The Bard's Tale I,II,III
 Xenon 1 & 2
 Zool 1 & 2
 
