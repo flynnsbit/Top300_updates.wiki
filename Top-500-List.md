@@ -29,6 +29,7 @@ History Line: 1914-1918
 I Have No Mouth, and I Must Scream
 It Came from the Desert 
 Legends of Valour
+LHX Attack Chopper
 Lost Vikings 2
 Major Striker
 Maniac Mansion
