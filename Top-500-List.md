@@ -369,6 +369,7 @@ Times of Lore
 Xenon 1 & 2
 Windwalker
 Winter Olympics
+Zak McKracken and the Alien Mindbenders
 Zool 1 & 2
 
 ```
