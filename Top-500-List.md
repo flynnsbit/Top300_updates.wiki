@@ -337,6 +337,7 @@ Chuck Yeager's Air Combat
 Civilization
 CyberMage: Darklight Awakening
 Darklands
+Deathtrack
 Dungeon Hack
 Gunship 2000
 Legends of Valour
