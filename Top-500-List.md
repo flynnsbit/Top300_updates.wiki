@@ -328,6 +328,7 @@ Super Mario World DX (2002)
 # Add:
 ```txt
 B-17 Flying Fortress
+Bumpy's Arcade Fantasy   
 Civilization
 Gunship 2000
 Space Hulk
@@ -338,6 +339,6 @@ Street Rod
 Street Rod 2
 Sid Meier's Colonization
 Test Drive 2 - The Duel
-Bumpy's Arcade Fantasy   
+
 
 ```
