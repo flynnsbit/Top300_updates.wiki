@@ -345,6 +345,7 @@ Gunship 2000
 Hardball III
 Legends of Valour
 Lost Vikings 2
+Maniac Mansion
 Master of Magic
 MegaTraveller 1: The Zhodani Conspiracy
 MegaTraveller 2: Quest for the Ancients
