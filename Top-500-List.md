@@ -365,6 +365,7 @@ The Bard's Tale I,II,III
 Times of Lore
 Xenon 1 & 2
 Windwalker
+Winter Olympics
 Zool 1 & 2
 
 ```
