@@ -334,6 +334,7 @@ Dungeon Hack
 Gunship 2000
 Lost Vikings 2
 Master of Magic
+Menzoberranzan
 Pirates! Gold
 Sid Meier's Colonization
 Space Hulk
