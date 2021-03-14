@@ -330,6 +330,7 @@ Super Mario World DX (2002)
 B-17 Flying Fortress
 Bumpy's Arcade Fantasy   
 Civilization
+Dungeon Hack
 Gunship 2000
 Space Hulk
 Lost Vikings 2
