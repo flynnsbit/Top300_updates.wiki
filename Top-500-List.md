@@ -27,6 +27,7 @@ I Have No Mouth, and I Must Scream
 It Came from the Desert 
 Legends of Valour
 Lost Vikings 2
+Major Striker
 Maniac Mansion
 Master of Magic
 MegaTraveller 1: The Zhodani Conspiracy
