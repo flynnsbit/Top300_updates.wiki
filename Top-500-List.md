@@ -334,6 +334,7 @@ Space Hulk
 Lost Vikings 2
 Master of Magic
 Xenon 1 & 2
+Secret Weapons of the Luftwaffe
 Street Rod
 Street Rod 2
 Sid Meier's Colonization
