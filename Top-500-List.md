@@ -49,13 +49,15 @@ The Bard's Tale I,II,III
 The Cycles: International Grand Prix Racing
 Track Attack (Test First)
 Times of Lore
-Xenon 1 & 2
+Xenon 1
+Xenon 2
 Wacky Wheels
 Windwalker
 Winter Olympics
 Wreckin Crew (Test First)
 Zak McKracken and the Alien Mindbenders
-Zool 1 & 2
+Zool 1
+Zool 2
 
 ```
 
