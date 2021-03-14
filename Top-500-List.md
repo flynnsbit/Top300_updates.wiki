@@ -22,6 +22,7 @@ Das Boot
 Deathtrack
 Dreamweb
 Dungeon Hack
+EGA Trek
 Gods
 Gunship 2000
 Hardball III
