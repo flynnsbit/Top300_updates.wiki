@@ -327,7 +327,6 @@ Super Mario World DX (2002)
 ```
 # Add:
 ```txt
-4x4 Offroad racing
 Autoduel
 Armored Fist
 B-17 Flying Fortress
