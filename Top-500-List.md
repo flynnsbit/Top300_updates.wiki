@@ -358,6 +358,7 @@ Space Hulk
 Space Rogue
 Street Rod
 Street Rod 2
+Stunt Island
 Test Drive 2 - The Duel
 The Bard's Tale I,II,III
 Times of Lore
