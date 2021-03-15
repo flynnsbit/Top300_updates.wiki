@@ -9,12 +9,15 @@ Alien Legacy
 Autoduel
 Armored Fist
 B-17 Flying Fortress
+Beneath a Steel Sky
+Betrayal at Krondor
 Broken Sword (aka Circle of Blood)
 Bumpy's Arcade Fantasy
 Car and Driver 
 Castles
 Chuck Yeager's Air Combat  
 Civilization
+Comanche: Maximum Overkill 
 Crazy Cars 3
 CyberMage: Darklight Awakening
 Darklands
@@ -22,23 +25,27 @@ Das Boot
 Deathtrack
 Dreamweb
 Dungeon Hack
+Dungeon Master II: Skullkeep
 EGA Trek
+Flight of the Amazon Queen
 Gods
 Gunship 2000
 Hardball III
 History Line: 1914-1918
 I Have No Mouth, and I Must Scream
-It Came from the Desert 
+It Came from the Desert
 Legends of Valour
 LHX Attack Chopper
 Lost Vikings 2
 Major Striker
 Maniac Mansion
+Martian Memorandum
 Master of Magic
 MegaTraveller 1: The Zhodani Conspiracy
 MegaTraveller 2: Quest for the Ancients
 Menzoberranzan
 Might and Magic III - The Isles of Terra
+Might and Magic IV - Clouds of Xeen
 Omega (Origin)
 Pinball Dreams
 Pirates! Gold
@@ -61,10 +68,14 @@ SubWar 2050
 Test Drive 2 - The Duel
 The Bard's Tale I,II,III
 The Cycles: International Grand Prix Racing
+The Elder Scrolls: Arena 
+The Elder Scrolls II: Daggerfall
 The Games: Summer Challenge
 The Games: Winter Challenge
+The Settlers
 Track Attack (Test First)
 Times of Lore
+Under a Killing Moon (if playable)
 Xenon 1
 Xenon 2
 Wacky Wheels
