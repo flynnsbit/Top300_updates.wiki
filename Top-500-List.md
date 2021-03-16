@@ -65,6 +65,7 @@ Street Rod 2
 Stronghold
 Stunt Island
 SubWar 2050
+Supaplex
 Test Drive 2 - The Duel
 The Bard's Tale I,II,III
 The Cycles: International Grand Prix Racing
