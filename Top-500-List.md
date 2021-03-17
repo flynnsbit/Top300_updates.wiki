@@ -66,6 +66,9 @@ Pinball Dreams
 Pirates! Gold
 Privateer 2: The Darkening (may not be possible)
 Pushover
+Quest for Glory II: Trial by Fire
+Quest for Glory III: The Wages of War
+Quest for Glory IV: Shadows of Darkness (CD/talkie version)
 Quarantine
 Raptor: Call of the Shadows
 Robinson's Requiem
