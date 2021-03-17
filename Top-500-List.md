@@ -76,7 +76,6 @@ The Elder Scrolls: Arena
 The Elder Scrolls II: Daggerfall
 The Games: Summer Challenge
 The Games: Winter Challenge
-The Settlers
 Track Attack (Test First)
 Times of Lore
 Under a Killing Moon (if playable)
