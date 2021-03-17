@@ -37,6 +37,7 @@ It Came from the Desert
 Legends of Valour
 LHX Attack Chopper
 Lost Vikings 2
+M.A.X
 Major Striker
 Maniac Mansion
 Martian Memorandum
