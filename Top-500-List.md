@@ -65,6 +65,7 @@ Pushover
 Quarantine
 Raptor: Call of the Shadows
 Robinson's Requiem
+Secret of Monkey Island 2, The
 Sid Meier's Colonization
 Siege
 Sim Tower
