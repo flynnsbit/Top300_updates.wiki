@@ -69,6 +69,7 @@ Pushover
 Quarantine
 Raptor: Call of the Shadows
 Robinson's Requiem
+RollerCoaster Tycoon 2
 Secret of Monkey Island 2, The
 Sid Meier's Colonization
 Siege
@@ -91,6 +92,7 @@ The Bard's Tale I,II,III
 The Cycles: International Grand Prix Racing
 The Elder Scrolls: Arena 
 The Elder Scrolls II: Daggerfall
+The Even More! Incredible Machine
 The Games: Summer Challenge
 The Games: Winter Challenge
 Track Attack (Test First)
