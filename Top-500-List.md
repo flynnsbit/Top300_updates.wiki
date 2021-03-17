@@ -9,6 +9,7 @@ Alien Legacy
 Autoduel
 Armored Fist
 B-17 Flying Fortress
+Battletech: The Crescent Hawk's Inception
 Beneath a Steel Sky
 Betrayal at Krondor
 Blood
@@ -23,6 +24,7 @@ Colonel's Bequest
 Comanche: Maximum Overkill 
 Crazy Cars 3
 CyberMage: Darklight Awakening
+Dagger of Amon Ra
 Darklands
 Das Boot
 Deathtrack
