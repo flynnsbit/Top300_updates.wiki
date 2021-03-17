@@ -13,11 +13,13 @@ Beneath a Steel Sky
 Betrayal at Krondor
 Blood
 Broken Sword (aka Circle of Blood)
+Buck Rogers: Matrix Cubed
 Bumpy's Arcade Fantasy
 Car and Driver 
 Castles
 Chuck Yeager's Air Combat  
 Civilization
+Colonel's Bequest
 Comanche: Maximum Overkill 
 Crazy Cars 3
 CyberMage: Darklight Awakening
