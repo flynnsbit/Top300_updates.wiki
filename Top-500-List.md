@@ -24,12 +24,16 @@ CyberMage: Darklight Awakening
 Darklands
 Das Boot
 Deathtrack
+Dragon's Lair
 Dreamweb
 Dungeon Hack
 Dungeon Master II: Skullkeep
 EGA Trek
+Elite-plus
 Flight of the Amazon Queen
+Formula 1: Grand-Prix
 Gods
+Gran Prix 2
 Gunship 2000
 Hardball III
 History Line: 1914-1918
@@ -41,6 +45,7 @@ Lost Vikings 2
 M.A.X
 Major Striker
 Maniac Mansion
+Mario and Luigi (2001) (Please Note: I add this to the wish-list, because I can see it in the "Remove" list..)
 Martian Memorandum
 Master of Magic
 MegaTraveller 1: The Zhodani Conspiracy
@@ -50,6 +55,7 @@ Might and Magic III - The Isles of Terra
 Might and Magic IV - Clouds of Xeen
 Might and Magic V - Darkside of Xeen (4 and 5 can be combined into one game "World of Xeen" if installed in the same directory too)
 Monster Bash
+North and South
 Omega (Origin)
 Pinball Dreams
 Pirates! Gold
@@ -60,14 +66,17 @@ Raptor: Call of the Shadows
 Robinson's Requiem
 Sid Meier's Colonization
 Siege
+Sim Tower
 Slicks 'n' Slide
 Solar Winds: The Escape 
+Space Ace
 Space Hulk
 Space Rogue
 Street Racer (Test first)
 Street Rod
 Street Rod 2
 Stronghold
+Stunt Car Racer
 Stunt Island
 SubWar 2050
 Supaplex
@@ -79,6 +88,7 @@ The Elder Scrolls II: Daggerfall
 The Games: Summer Challenge
 The Games: Winter Challenge
 Track Attack (Test First)
+TV Sports: BasketBall
 Times of Lore
 Under a Killing Moon (if playable)
 Xenon 1
