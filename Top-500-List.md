@@ -47,6 +47,7 @@ Menzoberranzan
 Might and Magic III - The Isles of Terra
 Might and Magic IV - Clouds of Xeen
 Might and Magic V - Darkside of Xeen (4 and 5 can be combined into one game "World of Xeen" if installed in the same directory too)
+Monster Bash
 Omega (Origin)
 Pinball Dreams
 Pirates! Gold
