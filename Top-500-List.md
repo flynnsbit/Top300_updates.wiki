@@ -466,7 +466,6 @@ Lion King, The (1994)
 NASCAR Racing 1 and 2
 Star Trek - Judgement Rites CD (1993)
 Mortal Kombat Trilogy (1997)
-Mario and Luigi (2001)
 Oddworld - Abe's Oddysee (1997)
 Super Mario World DX (2002)
 
