@@ -77,6 +77,7 @@ RollerCoaster Tycoon 2
 Secret of Monkey Island 2, The
 Sid Meier's Colonization
 Siege
+Sim Golf
 Sim Tower
 Slicks 'n' Slide
 Solar Winds: The Escape 
@@ -102,6 +103,7 @@ The Elder Scrolls II: Daggerfall
 The Even More! Incredible Machine
 The Games: Summer Challenge
 The Games: Winter Challenge
+Thief
 Toonstruck
 Track Attack (Test First)
 TV Sports: BasketBall
