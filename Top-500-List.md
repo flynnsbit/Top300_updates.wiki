@@ -81,6 +81,8 @@ Slicks 'n' Slide
 Solar Winds: The Escape 
 Space Ace
 Space Hulk
+Space Quest 2
+Space Quest 3
 Space Rogue
 Street Racer (Test first)
 Street Rod
