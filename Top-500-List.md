@@ -60,6 +60,7 @@ Indianapolis 500: The Simulation
 IndyCar Racing
 It Came from the Desert
 Legends of Valour
+K.G.B.
 LHX Attack Chopper
 Liero
 Lion King, The (1994) (adding here as it appears on Remove list)
@@ -88,6 +89,7 @@ Omega (Origin)
 Out of This World (1991)
 Pinball Dreams
 Pirates! Gold
+Pizza Tycoon
 Prince of Persia (1990)
 Privateer 2: The Darkening (may not be possible)
 Pushover
