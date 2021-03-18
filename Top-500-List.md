@@ -32,7 +32,11 @@ Dagger of Amon Ra
 Darklands
 Das Boot
 Deathtrack
+Descent (1995)
+Descent II (1996)
 Disney's Aladdin
+DOOM (1993)
+DOOM II (1994)
 Dragon's Lair
 Dreamweb
 Dungeon Hack
@@ -58,6 +62,8 @@ Liero
 Lost Vikings
 Lost Vikings 2
 M.A.X
+Magic Carpet 2 - The Netherworlds (1995)
+Magic Carpet Plus (1995)
 Major Striker
 Maniac Mansion
 Mario and Luigi (2001) (Please Note: I add this to the wish-list, because I can see it in the "Remove" list..)
@@ -75,8 +81,10 @@ NHL 96
 North and South
 Nuclear War
 Omega (Origin)
+Out of This World (1991)
 Pinball Dreams
 Pirates! Gold
+Prince of Persia (1990)
 Privateer 2: The Darkening (may not be possible)
 Pushover
 Quest for Glory II: Trial by Fire
@@ -131,6 +139,7 @@ Zak McKracken and the Alien Mindbenders
 Zone 66
 Zool 1
 Zool 2
+Zork I - The Great Underground Empire (1980)
 
 ```
 
