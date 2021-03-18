@@ -92,6 +92,7 @@ Quest for Glory III: The Wages of War
 Quest for Glory IV: Shadows of Darkness (CD/talkie version)
 Quarantine
 Raptor: Call of the Shadows
+Rise of the Dragon
 Robinson's Requiem
 RollerCoaster Tycoon 2
 Secret of Monkey Island 2, The
