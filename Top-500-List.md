@@ -55,6 +55,8 @@ Hardball III
 Heretic: Shadow of the Serpent Riders
 History Line: 1914-1918
 I Have No Mouth, and I Must Scream
+Indianapolis 500: The Simulation
+IndyCar Racing
 It Came from the Desert
 Legends of Valour
 LHX Attack Chopper
@@ -92,6 +94,7 @@ Quest for Glory II: Trial by Fire
 Quest for Glory III: The Wages of War
 Quest for Glory IV: Shadows of Darkness (CD/talkie version)
 Quarantine
+Race Drivin'
 Raptor: Call of the Shadows
 Rise of the Dragon
 Robinson's Requiem
