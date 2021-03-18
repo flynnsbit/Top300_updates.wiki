@@ -123,6 +123,7 @@ Stunt Car Racer
 Stunt Island
 SubWar 2050
 Supaplex
+Superhero League of Hoboken
 Terminal Velocity
 Test Drive 2 - The Duel
 The Bard's Tale I,II,III
