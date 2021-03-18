@@ -5,6 +5,8 @@
 4D Sports Boxing
 688 Attack Sub
 A-10 Tank Killer
+Alien Breed
+Alien Breed: Tower Assault
 Alien Legacy
 Autoduel
 Armored Fist
@@ -17,6 +19,7 @@ Blood
 Broken Sword (aka Circle of Blood)
 Buck Rogers: Matrix Cubed
 Bumpy's Arcade Fantasy
+Caesar II
 Car and Driver 
 Castles
 Chuck Yeager's Air Combat  
@@ -29,23 +32,30 @@ Dagger of Amon Ra
 Darklands
 Das Boot
 Deathtrack
+Disney's Aladdin
 Dragon's Lair
 Dreamweb
 Dungeon Hack
+Dungeon Keeper
 Dungeon Master II: Skullkeep
+Dyna Blaster
 EGA Trek
 Elite-plus
 Flight of the Amazon Queen
 Formula 1: Grand-Prix
 Gods
+Golden Axe
 Gran Prix 2
 Gunship 2000
 Hardball III
+Heretic: Shadow of the Serpent Riders
 History Line: 1914-1918
 I Have No Mouth, and I Must Scream
 It Came from the Desert
 Legends of Valour
 LHX Attack Chopper
+Liero
+Lost Vikings
 Lost Vikings 2
 M.A.X
 Major Striker
@@ -60,6 +70,8 @@ Might and Magic III - The Isles of Terra
 Might and Magic IV - Clouds of Xeen
 Might and Magic V - Darkside of Xeen (4 and 5 can be combined into one game "World of Xeen" if installed in the same directory too)
 Monster Bash
+NHL 95
+NHL 96
 North and South
 Nuclear War
 Omega (Origin)
