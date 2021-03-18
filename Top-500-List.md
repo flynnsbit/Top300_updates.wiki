@@ -108,6 +108,7 @@ Siege
 Sim Ant
 Sim Golf
 Sim Tower
+Simon The Sorcerer 1
 Slicks 'n' Slide
 Solar Winds: The Escape 
 Space Ace
