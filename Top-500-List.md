@@ -93,6 +93,7 @@ Stunt Car Racer
 Stunt Island
 SubWar 2050
 Supaplex
+Terminal Velocity
 Test Drive 2 - The Duel
 The Bard's Tale I,II,III
 The Cycles: International Grand Prix Racing
