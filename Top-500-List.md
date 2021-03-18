@@ -77,6 +77,7 @@ RollerCoaster Tycoon 2
 Secret of Monkey Island 2, The
 Sid Meier's Colonization
 Siege
+Sim Ant
 Sim Golf
 Sim Tower
 Slicks 'n' Slide
