@@ -100,6 +100,7 @@ The Elder Scrolls II: Daggerfall
 The Even More! Incredible Machine
 The Games: Summer Challenge
 The Games: Winter Challenge
+Toonstruck
 Track Attack (Test First)
 TV Sports: BasketBall
 Times of Lore
