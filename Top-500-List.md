@@ -32,8 +32,6 @@ Crazy Cars 3
 Crusader: No Remorse
 CyberMage: Darklight Awakening
 Dagger of Amon Ra
-Darius (2019 Mega Drive)
-Darius II (Mega Drive)
 Darklands
 Das Boot
 Deathtrack
@@ -53,7 +51,6 @@ Elite-plus
 Fade to Black
 Flight of the Amazon Queen
 Formula 1: Grand-Prix
-Gimmick!
 Gods
 Golden Axe
 Gran Prix 2
@@ -140,9 +137,6 @@ SubWar 2050
 Supaplex
 Superfrog
 Superhero League of Hoboken
-Super Real Mahjong P IV Custom
-Super Real Mahjong P V Custom
-Super Real Mahjong Special
 Terminal Velocity
 Test Drive 2 - The Duel
 The Bard's Tale I,II,III
