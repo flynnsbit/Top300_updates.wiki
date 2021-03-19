@@ -29,6 +29,7 @@ Civilization
 Colonel's Bequest
 Comanche: Maximum Overkill 
 Crazy Cars 3
+Crusader: No Remorse
 CyberMage: Darklight Awakening
 Dagger of Amon Ra
 Darklands
@@ -47,6 +48,7 @@ Dungeon Master II: Skullkeep
 Dyna Blaster
 EGA Trek
 Elite-plus
+Fade to Black
 Flight of the Amazon Queen
 Formula 1: Grand-Prix
 Gods
@@ -54,6 +56,7 @@ Golden Axe
 Gran Prix 2
 Gunship 2000
 Hardball III
+Harvester
 Heretic: Shadow of the Serpent Riders
 History Line: 1914-1918
 I Have No Mouth, and I Must Scream
@@ -61,6 +64,7 @@ Indianapolis 500: The Simulation
 IndyCar Racing
 It Came from the Desert
 Legends of Valour
+Lighthouse: The Dark Being
 K.G.B.
 LHX Attack Chopper
 Liero
@@ -101,6 +105,7 @@ Quest for Glory III: The Wages of War
 Quest for Glory IV: Shadows of Darkness (CD/talkie version)
 Quarantine
 Race Drivin'
+Rally Sport
 Raptor: Call of the Shadows
 Rise of the Dragon
 Robinson's Requiem
@@ -119,6 +124,7 @@ Space Hulk
 Space Quest 2
 Space Quest 3
 Space Rogue
+Stormlord
 Street Racer (Test first)
 Street Rod
 Street Rod 2
@@ -127,6 +133,7 @@ Stunt Car Racer
 Stunt Island
 SubWar 2050
 Supaplex
+Superfrog
 Superhero League of Hoboken
 Terminal Velocity
 Test Drive 2 - The Duel
@@ -141,6 +148,7 @@ Thief
 T.F.X.
 Toonstruck
 Track Attack (Test First)
+Turrican II: The Final Fight
 TV Sports: BasketBall
 Times of Lore
 Under a Killing Moon (if playable)
