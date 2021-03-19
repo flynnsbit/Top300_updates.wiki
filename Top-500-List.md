@@ -70,6 +70,7 @@ LHX Attack Chopper
 Liero
 Lion King, The (1994) (adding here as it appears on Remove list)
 Litil Divil
+Lost Treasures of Infocom vol. I & II (provides Zork I-III and many other text adventures)
 Lost Vikings
 Lost Vikings 2
 M.A.X
