@@ -14,6 +14,7 @@ B-17 Flying Fortress
 Battletech: The Crescent Hawk's Inception
 Beneath a Steel Sky
 Betrayal at Krondor
+Blade Runner (Westwood)
 Blockout
 Blood
 Bloodnet
