@@ -31,6 +31,8 @@ Caesar II
 Ceasar III
 Car and Driver 
 Castles
+Chaos Engine, The
+Chronicles of the Sword
 Chuck Yeager's Air Combat  
 Circuit's Edge
 Civilization
@@ -40,6 +42,7 @@ Comanche: Maximum Overkill
 Command & Conquer
 Crazy Cars 3
 Crusader: No Remorse
+Crusader: No Regret
 CyberMage: Darklight Awakening
 Dagger of Amon Ra
 Darklands
