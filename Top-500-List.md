@@ -182,6 +182,7 @@ The Even More! Incredible Machine
 The Games: Summer Challenge
 The Games: Winter Challenge
 Thief
+Third Reich (1996)
 T.F.X.
 Toonstruck
 Track Attack (Test First)
