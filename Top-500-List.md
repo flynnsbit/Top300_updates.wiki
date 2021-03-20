@@ -160,7 +160,7 @@ Versailles 1685
 Xenon 1
 Xenon 2
 Wacky Wheels
-Warlords II or Warlords II Deluxe (by SSI)
+Warlords II or Warlords II Deluxe (by SSG)
 Windwalker
 Wreckin Crew (Test First)
 Zak McKracken and the Alien Mindbenders
