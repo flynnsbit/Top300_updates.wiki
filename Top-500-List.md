@@ -156,6 +156,7 @@ Under a Killing Moon (if playable)
 Xenon 1
 Xenon 2
 Wacky Wheels
+Warlords II (by SSI)
 Windwalker
 Wreckin Crew (Test First)
 Zak McKracken and the Alien Mindbenders
