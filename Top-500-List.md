@@ -38,6 +38,7 @@ Circuit's Edge
 Civilization
 Colonel's Bequest
 Conquest of the New World Deluxe Edition
+CONQUESTS OF THE LONGBOW: The Legend of Robin Hood
 Comanche: Maximum Overkill 
 Command & Conquer
 Crazy Cars 3
