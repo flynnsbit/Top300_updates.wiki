@@ -104,6 +104,7 @@ Menzoberranzan
 Might and Magic III - The Isles of Terra
 Might and Magic IV - Clouds of Xeen
 Might and Magic V - Darkside of Xeen (4 and 5 can be combined into one game "World of Xeen" if installed in the same directory too)
+Monkey Island 2: LeChuck's Revenge (1991)
 Monster Bash
 NHL 95
 NHL 96
@@ -114,6 +115,8 @@ OMF 2097
 Out of This World (1991)
 Overkill (1992)
 Pinball Dreams
+Pinball Fantasies (1992)
+Pinball Illusions (1995)
 Pirates! Gold
 Pizza Tycoon
 Police Quest II: The Vengeance (1988)
@@ -140,6 +143,7 @@ Sim Ant
 Sim Golf
 Sim Tower
 Simon The Sorcerer 1
+Slam Tilt (1996)
 Slicks 'n' Slide
 Solar Winds: The Escape 
 Space Ace
