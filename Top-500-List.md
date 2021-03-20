@@ -112,6 +112,7 @@ Quarantine
 Race Drivin'
 Rally Sport
 Raptor: Call of the Shadows
+Red Alert
 Rise of the Dragon
 Robinson's Requiem
 RollerCoaster Tycoon 2
