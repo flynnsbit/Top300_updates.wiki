@@ -15,10 +15,12 @@ B-17 Flying Fortress
 Battletech: The Crescent Hawk's Inception
 Beneath a Steel Sky
 Betrayal at Krondor
+Bio Menace
 Blade Runner (Westwood)
 Blockout
 Blood
 Bloodnet
+Brain Dead 13
 Broken Sword (aka Circle of Blood)
 Buck Rogers: Matrix Cubed
 Bumpy's Arcade Fantasy
@@ -27,6 +29,7 @@ Ceasar III
 Car and Driver 
 Castles
 Chuck Yeager's Air Combat  
+Circuit's Edge
 Civilization
 Colonel's Bequest
 Conquest of the New World Deluxe Edition
@@ -50,11 +53,13 @@ Dungeon Hack
 Dungeon Keeper
 Dungeon Master II: Skullkeep
 Dyna Blaster
+Ecstatica
 EGA Trek
 Elite-plus
 Fade to Black
 Flight of the Amazon Queen
 Formula 1: Grand-Prix
+God of Thunder
 Gods
 Golden Axe
 Gran Prix 2
@@ -69,9 +74,11 @@ IndyCar Racing
 It Came from the Desert
 Legends of Valour
 Lighthouse: The Dark Being
+Lychnis
 K.G.B.
 LHX Attack Chopper
 Liero
+Lion
 Lion King, The (1994) (adding here as it appears on Remove list)
 Litil Divil
 Lost Treasures of Infocom vol. I & II (provides Zork I-III and many other text adventures)
@@ -97,6 +104,7 @@ NHL 96
 North and South
 Nuclear War
 Omega (Origin)
+OMF 2097
 Out of This World (1991)
 Overkill (1992)
 Pinball Dreams
@@ -116,6 +124,7 @@ Red Alert
 Rise of the Dragon
 Robinson's Requiem
 RollerCoaster Tycoon 2
+Sango Fighter
 Secret of Monkey Island 2, The
 Sid Meier's Colonization
 Siege
@@ -164,6 +173,7 @@ Xenon 2
 Wacky Wheels
 Warlords II or Warlords II Deluxe (by SSG)
 Windwalker
+Wolf
 Wreckin Crew (Test First)
 Zak McKracken and the Alien Mindbenders
 Zone 66
