@@ -160,6 +160,7 @@ Space Hulk
 Space Quest 2
 Space Quest 3
 Space Rogue
+Steel Panthers
 Stormlord
 Street Racer (Test first)
 Street Rod
