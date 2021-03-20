@@ -9,6 +9,7 @@ Alien Breed
 Alien Breed: Tower Assault
 Alien Legacy
 Alien Trilogy
+Alley Cat (1984)
 Autoduel
 Armored Fist
 B-17 Flying Fortress
