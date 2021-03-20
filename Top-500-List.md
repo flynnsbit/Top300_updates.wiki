@@ -8,6 +8,7 @@ A-10 Tank Killer
 Alien Breed
 Alien Breed: Tower Assault
 Alien Legacy
+Alien Trilogy
 Autoduel
 Armored Fist
 B-17 Flying Fortress
@@ -22,11 +23,13 @@ Broken Sword (aka Circle of Blood)
 Buck Rogers: Matrix Cubed
 Bumpy's Arcade Fantasy
 Caesar II
+Ceasar III
 Car and Driver 
 Castles
 Chuck Yeager's Air Combat  
 Civilization
 Colonel's Bequest
+Conquest of the New World Deluxe Edition
 Comanche: Maximum Overkill 
 Crazy Cars 3
 Crusader: No Remorse
@@ -153,6 +156,7 @@ Turrican II: The Final Fight
 TV Sports: BasketBall
 Times of Lore
 Under a Killing Moon (if playable)
+Versailles 1685
 Xenon 1
 Xenon 2
 Wacky Wheels
