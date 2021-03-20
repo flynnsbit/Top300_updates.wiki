@@ -52,6 +52,7 @@ DOOM (1993)
 DOOM II (1994)
 Dragon's Lair
 Dreamweb
+Duck Tales
 Dungeon Hack
 Dungeon Keeper
 Dungeon Master II: Skullkeep
@@ -104,6 +105,7 @@ Master of Magic
 MegaTraveller 1: The Zhodani Conspiracy
 MegaTraveller 2: Quest for the Ancients
 Menzoberranzan
+Metal Gear
 Might and Magic III - The Isles of Terra
 Might and Magic IV - Clouds of Xeen
 Might and Magic V - Darkside of Xeen (4 and 5 can be combined into one game "World of Xeen" if installed in the same directory too)
