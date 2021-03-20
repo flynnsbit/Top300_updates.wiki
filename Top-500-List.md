@@ -13,6 +13,7 @@ Alley Cat (1984)
 Autoduel
 Armored Fist
 B-17 Flying Fortress
+Battle Chess (1988)
 Battletech: The Crescent Hawk's Inception
 Beneath a Steel Sky
 Betrayal at Krondor
