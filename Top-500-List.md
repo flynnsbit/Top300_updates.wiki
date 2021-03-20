@@ -31,6 +31,7 @@ Civilization
 Colonel's Bequest
 Conquest of the New World Deluxe Edition
 Comanche: Maximum Overkill 
+Command & Conquer
 Crazy Cars 3
 Crusader: No Remorse
 CyberMage: Darklight Awakening
