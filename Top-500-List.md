@@ -76,6 +76,12 @@ Legends of Valour
 Lighthouse: The Dark Being
 Lychnis
 K.G.B.
+Leisure Suit Larry in the Land of the Lounge Lizards (original: 1987; remake: 1991)
+Leisure Suit Larry Goes Looking for Love (in Several Wrong Places) (1988)
+Leisure Suit Larry III: Passionate Patti in Pursuit of the Pulsating Pectorals (1989)
+Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work (1991)
+Leisure Suit Larry 6: Shape Up or Slip Out! (1993, CD version in 1994)
+Leisure Suit Larry: Love for Sail! (1996)
 LHX Attack Chopper
 Liero
 Lion
@@ -110,6 +116,7 @@ Overkill (1992)
 Pinball Dreams
 Pirates! Gold
 Pizza Tycoon
+Police Quest II: The Vengeance (1988)
 Prince of Persia (1990)
 Privateer 2: The Darkening (may not be possible)
 Pushover
@@ -126,6 +133,7 @@ Robinson's Requiem
 RollerCoaster Tycoon 2
 Sango Fighter
 Secret of Monkey Island 2, The
+Sid & Al's Incredible Toons (1994)
 Sid Meier's Colonization
 Siege
 Sim Ant
