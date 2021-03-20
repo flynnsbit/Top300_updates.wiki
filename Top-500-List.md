@@ -12,6 +12,7 @@ Alien Legacy
 Alien Trilogy
 Alley Cat (1984)
 Autoduel
+Avalon Hill's Advanced Civilization
 Armored Fist
 B-17 Flying Fortress
 Battle Chess (1988)
