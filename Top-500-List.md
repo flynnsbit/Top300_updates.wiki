@@ -195,7 +195,6 @@ SubWar 2050
 Supaplex
 Superfrog
 Superhero League of Hoboken
-System Shock
 Terminal Velocity
 Test Drive 2 - The Duel
 The Bard's Tale I,II,III
