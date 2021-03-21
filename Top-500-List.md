@@ -9,6 +9,7 @@ Add:
 
 11th Hour
 4D Sports Boxing
+4D Sport Driving
 688 Attack Sub
 A-10 Tank Killer
 Aces of the deep
@@ -74,9 +75,11 @@ EGA Trek
 Elite-plus
 Fade to Black
 Fallout (1997)
+Fallout 2
 Fast Attack
 Flight of the Amazon Queen
 Formula 1: Grand-Prix
+Frontier: Elite 2
 Future Wars
 God of Thunder
 Gods
@@ -166,6 +169,7 @@ SimCity Classic (1992, MT-32 support)
 Sim Golf
 Sim Tower
 Simon The Sorcerer 1
+Simon The Sorcerer 2
 Slam Tilt (1996)
 Slicks 'n' Slide
 Solar Winds: The Escape 
@@ -189,6 +193,7 @@ SubWar 2050
 Supaplex
 Superfrog
 Superhero League of Hoboken
+System Shock
 Terminal Velocity
 Test Drive 2 - The Duel
 The Bard's Tale I,II,III
