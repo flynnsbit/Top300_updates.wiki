@@ -116,8 +116,8 @@ Might and Magic III - The Isles of Terra
 Might and Magic IV - Clouds of Xeen
 Might and Magic V - Darkside of Xeen (4 and 5 can be combined into one game "World of Xeen" if installed in the same directory too)
 Monster Bash
-NHL 95
-NHL 96
+NHL Hockey '95
+NHL '96
 North and South
 Nuclear War
 Omega (Origin)
@@ -150,6 +150,7 @@ Sid & Al's Incredible Toons (1994)
 Sid Meier's Colonization
 Siege
 Sim Ant
+SimCity Classic (1992, MT-32 support)
 Sim Golf
 Sim Tower
 Simon The Sorcerer 1
