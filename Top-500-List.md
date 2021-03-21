@@ -66,6 +66,7 @@ Ecstatica
 EGA Trek
 Elite-plus
 Fade to Black
+Fallout (1997, Interplay)
 Flight of the Amazon Queen
 Formula 1: Grand-Prix
 God of Thunder
@@ -186,7 +187,7 @@ The Games: Winter Challenge
 Thief
 Third Reich (1996)
 T.F.X.
-Tony LaRussa Baseball II
+Tony LaRussa Baseball II (w/ 1992 Players, Stadium, Fantasy Draft expansions)
 Toonstruck
 Track Attack (Test First)
 Turrican II: The Final Fight
@@ -202,6 +203,7 @@ Wayne Gretzky Hockey 3
 Windwalker
 Wolf
 Wreckin Crew (Test First)
+WWF WrestleMania: The Arcade Game
 Zak McKracken and the Alien Mindbenders
 Zone 66
 Zool 1
