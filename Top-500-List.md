@@ -67,6 +67,7 @@ Ecstatica
 EGA Trek
 Elite-plus
 Fade to Black
+Fast Attack
 Flight of the Amazon Queen
 Formula 1: Grand-Prix
 God of Thunder
