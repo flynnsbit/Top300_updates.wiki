@@ -77,6 +77,7 @@ Hardball III
 Harvester
 Heretic: Shadow of the Serpent Riders
 History Line: 1914-1918
+Hockey League Simulator 2
 I Have No Mouth, and I Must Scream
 Indianapolis 500: The Simulation
 IndyCar Racing
@@ -184,6 +185,7 @@ The Games: Winter Challenge
 Thief
 Third Reich (1996)
 T.F.X.
+Tony LaRussa Baseball II
 Toonstruck
 Track Attack (Test First)
 Turrican II: The Final Fight
@@ -195,6 +197,7 @@ Xenon 1
 Xenon 2
 Wacky Wheels
 Warlords II or Warlords II Deluxe (by SSG)
+Wayne Gretzky Hockey 3
 Windwalker
 Wolf
 Wreckin Crew (Test First)
