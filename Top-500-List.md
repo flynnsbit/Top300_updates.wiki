@@ -77,6 +77,7 @@ Fallout (1997)
 Fast Attack
 Flight of the Amazon Queen
 Formula 1: Grand-Prix
+Future Wars
 God of Thunder
 Gods
 Golden Axe
@@ -86,6 +87,7 @@ Hardball III
 Harvester
 Heretic: Shadow of the Serpent Riders
 History Line: 1914-1918
+Hitchhiker's Guide to the Galaxy, The
 Hockey League Simulator 2
 I Have No Mouth, and I Must Scream
 Indianapolis 500: The Simulation
@@ -172,6 +174,9 @@ Space Hulk
 Space Quest 2
 Space Quest 3
 Space Rogue
+Spellcasting 101: Sorcerers get all the girls
+Spellcasting 102: The Sorcerer's Appliance
+Spellcasting 103: Spring Break
 Steel Panthers
 Stormlord
 Street Racer (Test first)
@@ -276,6 +281,7 @@ Constructor (1997)
 Cosmo's Cosmic Adventure - Forbidden Planet (1992)
 Crystal Caves (1991)
 D-Generation (1991)
+Detroit
 DOOM (1993)
 DOOM II (1994)
 Dangerous Dave in the Haunted Mansion (1991)
