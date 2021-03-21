@@ -68,6 +68,8 @@ Dreamweb
 Duck Tales
 Dungeon Hack
 Dungeon Keeper
+Dungeon Master
+Dungeon Master ‚Lord Chaos strikes back‘
 Dungeon Master II: Skullkeep
 Dyna Blaster
 Ecstatica
