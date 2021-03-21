@@ -50,6 +50,7 @@ Dagger of Amon Ra
 Darklands
 Das Boot
 Deathtrack
+Defender of the Crown
 Descent (1995)
 Descent II (1996)
 Disney's Aladdin
