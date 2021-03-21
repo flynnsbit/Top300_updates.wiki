@@ -67,6 +67,7 @@ Ecstatica
 EGA Trek
 Elite-plus
 Fade to Black
+Fallout (1997)
 Fast Attack
 Flight of the Amazon Queen
 Formula 1: Grand-Prix
@@ -522,7 +523,7 @@ Zork III - The Dungeon Master (1982)
 # Remove:
 ```txt
 
-Fallout
+Fallout (1990)
 Discworld 2
 4D Prince of Persia
 Arkanoid II
