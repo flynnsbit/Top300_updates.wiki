@@ -1,5 +1,5 @@
 
-# Add:
+# Add:Rusty
 ```txt
 11th Hour
 4D Sports Boxing
@@ -70,7 +70,6 @@ Fade to Black
 Fallout (1997)
 Fast Attack
 Flight of the Amazon Queen
-Frontier: First Encounters
 Formula 1: Grand-Prix
 God of Thunder
 Gods
