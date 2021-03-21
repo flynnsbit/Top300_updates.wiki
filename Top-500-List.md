@@ -538,5 +538,10 @@ Star Trek - Judgement Rites CD (1993)
 Mortal Kombat Trilogy (1997)
 Oddworld - Abe's Oddysee (1997)
 Super Mario World DX (2002)
+Street Fighter (1988)
+Street Fighter II (1992)
+Street Fighter II The World Warrior (1993)
+Super Street Fighter II (1996)
+Super Street Fighter II Turbo (1995)
 
 ```
