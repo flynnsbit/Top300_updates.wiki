@@ -4,7 +4,7 @@ Gene Wars
 KKND
 
 
-# Add:Rusty
+# Add:Rusty (originally a PC-88 game ported to DOS, in the mould of the original Castlevania games)
 ```txt
 11th Hour
 4D Sports Boxing
