@@ -4,7 +4,8 @@ Gene Wars
 
 KKND
 
-# Add: Rusty (originally a PC-88 game ported to DOS, in the mold of the original Castlevania games)
+# 
+Add: 
 
 11th Hour
 4D Sports Boxing
@@ -151,6 +152,7 @@ Raptor: Call of the Shadows
 Red Alert
 Rise of the Dragon
 Robinson's Requiem
+Rusty (originally a PC-88 game ported to DOS, in the mold of the original Castlevania games)
 RollerCoaster Tycoon 2
 Sango Fighter
 Secret of Monkey Island 2, The
