@@ -225,6 +225,7 @@ Wayne Gretzky Hockey 3
 Windwalker
 Wolf
 Wreckin Crew (Test First)
+Z (1996)
 Zak McKracken and the Alien Mindbenders
 Zone 66
 Zool 1
