@@ -80,6 +80,7 @@ Fade to Black
 Fallout (1997)
 Fallout 2
 Fast Attack
+Flashback (1992)
 Flight of the Amazon Queen
 Formula 1: Grand-Prix
 Frontier: Elite 2
