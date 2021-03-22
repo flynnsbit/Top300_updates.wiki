@@ -66,6 +66,7 @@ DOOM II (1994)
 Dragon's Lair
 Dreamweb
 Duck Tales
+Duke Nukem
 Dungeon Hack
 Dungeon Keeper
 Dungeon Master
@@ -172,6 +173,7 @@ Sim Golf
 Sim Tower
 Simon The Sorcerer 1
 Simon The Sorcerer 2
+Skyroads
 Slam Tilt (1996)
 Slicks 'n' Slide
 Solar Winds: The Escape 
