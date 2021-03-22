@@ -157,7 +157,6 @@ Quest for Glory IV: Shadows of Darkness (CD/talkie version)
 Quarantine
 Race Drivin'
 Rally Sport
-Raptor: Call of the Shadows
 Red Alert
 Rise of the Dragon
 Robinson's Requiem
