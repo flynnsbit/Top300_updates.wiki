@@ -66,7 +66,7 @@ DOOM II (1994)
 Dragon's Lair
 Dreamweb
 Duck Tales
-Duke Nukem
+Duke Nukem II
 Dungeon Hack
 Dungeon Keeper
 Dungeon Master
