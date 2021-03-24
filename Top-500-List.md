@@ -187,6 +187,7 @@ Space Rogue
 Spellcasting 101: Sorcerers get all the girls
 Spellcasting 102: The Sorcerer's Appliance
 Spellcasting 103: Spring Break
+Star Trek: The Next Generation - A Final Unity
 Steel Panthers
 Stormlord
 Street Racer (Test first)
