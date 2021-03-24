@@ -73,6 +73,8 @@ Dungeon Master
 Dungeon Master ‚Lord Chaos strikes back‘
 Dungeon Master II: Skullkeep
 Dyna Blaster
+Eco Quest 1
+Eco Quest 2
 Ecstatica
 EGA Trek
 Elite-plus
