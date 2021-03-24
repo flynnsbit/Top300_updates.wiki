@@ -1,4 +1,7 @@
 ```txt
+add: terse
+Commander Blood (working?)
+
 add: iain
 Gene Wars
 
