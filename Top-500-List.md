@@ -38,6 +38,7 @@ Brain Dead 13
 Broken Sword (aka Circle of Blood)
 Buck Rogers: Matrix Cubed
 Bumpy's Arcade Fantasy
+C-Dogs
 Caesar II
 Ceasar III
 Car and Driver 
@@ -90,6 +91,7 @@ Flight of the Amazon Queen
 Formula 1: Grand-Prix
 Frontier: Elite 2
 Future Wars
+Gladiator (1995)
 God of Thunder
 Gods
 Golden Axe
@@ -172,6 +174,7 @@ Secret of Monkey Island 2, The
 Sid & Al's Incredible Toons (1994)
 Sid Meier's Colonization
 Siege
+Silpheed
 Sim Ant
 SimCity Classic (1992, MT-32 support)
 Sim Golf
