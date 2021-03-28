@@ -96,6 +96,7 @@ God of Thunder
 Gods
 Golden Axe
 Gran Prix 2
+Grand theft auto
 Gunship 2000
 Hardball III
 Harvester
