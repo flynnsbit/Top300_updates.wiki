@@ -16,6 +16,7 @@ Add:
 688 Attack Sub
 A-10 Tank Killer
 Aces of the deep
+Afterlife (1996)
 Alien Breed
 Alien Breed: Tower Assault
 Alien Legacy
