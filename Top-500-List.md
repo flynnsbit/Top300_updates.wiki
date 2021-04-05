@@ -159,6 +159,7 @@ Pinball Illusions (1995)
 Pirates! Gold
 Pizza Tycoon
 Police Quest II: The Vengeance (1988)
+Police Quest 4
 Prince of Persia (1990)
 Privateer 2: The Darkening (may not be possible)
 Pushover
