@@ -45,6 +45,7 @@ Caesar II
 Ceasar III
 Car and Driver 
 Castles
+Castle of Dr Brain (1991)
 Chaos Engine, The
 Chronicles of the Sword
 Chuck Yeager's Air Combat  
