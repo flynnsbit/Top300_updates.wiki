@@ -24,6 +24,7 @@ Alien Trilogy
 Alley Cat (1984)
 Autoduel
 Avalon Hill's Advanced Civilization
+Armor Alley (1991)
 Armored Fist
 B-17 Flying Fortress
 Battle Chess (1988)
