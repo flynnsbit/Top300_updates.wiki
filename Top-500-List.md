@@ -83,6 +83,7 @@ Eco Quest 2
 Ecstatica
 EGA Trek
 Elite-plus
+Ernie's Big Splash
 Fade to Black
 Fallout (1997)
 Fallout 2
