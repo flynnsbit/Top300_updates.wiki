@@ -81,6 +81,7 @@ Dungeon Master
 Dungeon Master ‚Lord Chaos strikes back‘
 Dungeon Master II: Skullkeep
 Dyna Blaster
+Earth 2140
 Eco Quest 1
 Eco Quest 2
 Ecstatica
