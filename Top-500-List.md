@@ -234,6 +234,7 @@ Track Attack (Test First)
 Turrican II: The Final Fight
 TV Sports: BasketBall
 Times of Lore
+Ultima: Worlds of Adventure 2: Martian Dreams
 Under a Killing Moon (if playable)
 Utopia The Creation of a Nation
 Versailles 1685
