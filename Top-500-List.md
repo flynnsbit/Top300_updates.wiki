@@ -1,4 +1,7 @@
 ```txt
+add: Hedders
+Realms Of The Haunting
+
 add: terse
 Commander Blood (working?)
 
