@@ -1,4 +1,7 @@
 ```txt
+check/add:
+Microsoft Flight Simulator 4.0b (5.1 already present, 4.0b may run better)
+
 add: Hedders
 Realms Of The Haunting
 
