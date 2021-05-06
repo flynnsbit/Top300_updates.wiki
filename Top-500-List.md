@@ -2,6 +2,7 @@
 
 add: cognitivegears
 Thexder
+Thexder 2 (Fire Hawk: Thexder – The Second Contact)
 Battle Chess II: Chinese Chess
 Battle Chess 4000
 Master of Orion
@@ -9,6 +10,12 @@ Test Drive III: The Passion
 Rogue
 Lode Runner
 Pinball Construction Set
+BattleTech: The Crescent Hawk's Revenge
+Codename: ICEMAN
+Companions of Xanth
+The Hunt for the Red October
+SimAnt
+
 
 
 check/add: meauxdal
