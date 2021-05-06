@@ -7,6 +7,8 @@ Battle Chess 4000
 Master of Orion
 Test Drive III: The Passion
 Rogue
+Lode Runner
+Pinball Construction Set
 
 
 check/add: meauxdal
