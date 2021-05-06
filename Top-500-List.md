@@ -1,4 +1,13 @@
 ```txt
+
+add: cognitivegears
+Thexder
+Battle Chess II: Chinese Chess
+Battle Chess 4000
+Master of Orion
+Test Drive III: The Passion
+
+
 check/add: meauxdal
 Microsoft Flight Simulator 4.0b (5.1 already present, 4.0b may run better)
 
