@@ -6,6 +6,7 @@ Battle Chess II: Chinese Chess
 Battle Chess 4000
 Master of Orion
 Test Drive III: The Passion
+Rogue
 
 
 check/add: meauxdal
