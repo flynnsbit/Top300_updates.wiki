@@ -163,14 +163,12 @@ Chronicles of the Sword (1996)
 Chuck Yeager's Air Combat (1991)
 Circle of Blood (1996) - [Broken Sword: The Shadow of the Templars]
 Circuit's Edge (1990)
-Conquest of the New World Deluxe Edition
-CONQUESTS OF THE LONGBOW: The Legend of Robin Hood
-Comanche: Maximum Overkill 
-Command & Conquer
-Crazy Cars 3
-Crusader: No Remorse
-Crusader: No Regret
-CyberMage: Darklight Awakening
+Conquest of the New World Deluxe (1997)
+Conquests of the Longbow - The Legend of Robin Hood (1991)
+Comanche: Maximum Overkill (?)
+Crusader - No Regret (1996)
+Crusader - No Remorse (1995)
+CyberMage - Darklight Awakening (1995)
 Darklands
 Das Boot
 Deathtrack
@@ -220,6 +218,7 @@ I Have No Mouth, and I Must Scream
 Indianapolis 500: The Simulation
 IndyCar Racing
 It Came from the Desert
+Lamborghini - American Challenge (1992) - [Crazy Cars III]
 Laura Bow 1 - The Colonel's Bequest (1989)
 Laura Bow 2 - The Dagger of Amon Ra (1992)
 Legends of Valour
