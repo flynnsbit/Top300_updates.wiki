@@ -47,6 +47,7 @@ Alone in the Dark 2 (1993)
 Alone in the Dark 3 (1994)
 Bargon Attack (1992)
 Blue Force (1993)
+Captain Comic II - Fractured Reality (1990)
 Codename ICEMAN (1989)
 Commander Keen - Keen Dreams (1993)
 Conquests of Camelot - The Search for the Grail (1990)
@@ -120,8 +121,8 @@ Add:
 4-D Boxing (1991)
 4D Sport Driving (?)
 688 Attack Sub (1989)
-Aces of the deep
-Adventures of Captain Comic
+Aces of the Deep (1994)
+Adventures of Captain Comic, The (1988)
 Afterlife (1996)
 Alien Breed
 Alien Breed: Tower Assault
