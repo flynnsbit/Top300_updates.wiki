@@ -378,7 +378,9 @@ Zool 2
 
 # Original List:
 ```txt
-
+-----------------------------------
+Top 300 Original List
+-----------------------------------
 1830 Railroads and Robber Barons (1995)
 1869 (1992)
 2400 AD (1988)
@@ -686,7 +688,9 @@ Zork III - The Dungeon Master (1982)
 
 # Remove:
 ```txt
-
+-----------------------------------
+REMOVE: Games That Need Removed
+-----------------------------------
 Fallout (1990)
 Discworld 2
 4D Prince of Persia
