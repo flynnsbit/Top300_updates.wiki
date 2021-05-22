@@ -147,6 +147,7 @@ Blade Runner (Westwood)
 Blockout (1989)
 Blood (1997)
 Bloodnet (1993)
+Boot, Das - German U-Boat Simulation (1990)
 Brain Dead 13 (1995)
 Buck Rogers - Matrix Cubed (1992)
 Bumpy's Arcade Fantasy (1992)
@@ -169,15 +170,16 @@ Comanche: Maximum Overkill (?)
 Crusader - No Regret (1996)
 Crusader - No Remorse (1995)
 CyberMage - Darklight Awakening (1995)
-Darklands
-Das Boot
-Deathtrack
-Defender of the Crown
-Disney's Aladdin
-Dragon's Lair
-Dreamweb
-Duck Tales
-Duke Nukem II
+Darklands (1992)
+Deathtrack (1989)
+Defender of the Crown CD-ROM (1987)
+Disney's Aladdin (1994)
+Disney's Duck Tales - The Quest for Gold (1990)
+Dragon's Lair (1993)
+Dragon's Lair II - Time Warp (1990)
+Dragon's Lair III - The Curse of Mordread (1992)
+Dreamweb CD (1994)
+Duke Nukem II (1993)
 Dungeon Hack
 Dungeon Keeper
 Dungeon Master
@@ -677,6 +679,8 @@ Brix 2-4
 Ceasar III (Windows Game)
 Chessmaster 2000
 Constructor
+DOOM (1993) - (The Ultimate DOOM makes this version obsolete)
+Duke Nukem 3D (1996) - (Duke Nukem 3D: Atomic Edition makes this version obsolete)
 The Incredible Machines 1-2
 King's Quest I - Quest for the Crown VGA (1990)
 Lion King, The (1994)
