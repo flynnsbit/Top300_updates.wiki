@@ -77,7 +77,6 @@ Lost in Time (1993)
 Lure of the Temptress (1992)
 Manhunter 1 - New York (1988)
 Manhunter 2 - San Francisco (1989)
-Maniac Mansion Enhanced (1988)
 Master Levels for DOOM II (1995)
 Mixed-Up Fairy Tales (1991)
 Mixed-Up Mother Goose (1991)
@@ -111,9 +110,6 @@ Time Gate - Knight's Chase (1995)
 Uninvited (1986)
 WaxWorks (1992)
 
-
-
-KKND
 
 # 
 Add: 
@@ -228,6 +224,7 @@ Legends of Valour (1992)
 Lighthouse - The Dark Being (1996)
 Lychnis (1994)
 KGB (1992)
+KKND - Krush, Kill 'N' Destroy (1997)
 Leisure Suit Larry 1 - Land of the Lounge Lizards (1987)
 Leisure Suit Larry 1 - Land of the Lounge Lizards VGA (1991)
 Leisure Suit Larry 2 - Goes looking for Love in Several Wrong Places (1988)
@@ -235,19 +232,19 @@ Leisure Suit Larry 3 - Passionate Patti in Pursuit of the Pulsating Pectorals (1
 Leisure Suit Larry 5 - Passionate Patti Does a Little Undercover Work (1991)
 Leisure Suit Larry 6 - Shape Up or Slip Out (1993)
 Leisure Suit Larry 7 - Love for Sail (1996)
-LHX Attack Chopper
-Liero
-Lion
-Lion King, The (1994) (adding here as it appears on Remove list)
-Litil Divil
-Lost Treasures of Infocom vol. I & II (provides Zork I-III and many other text adventures)
-Lost Vikings
-Lost Vikings 2
-M.A.X
-Major Striker
-Maniac Mansion
+LHX Attack Chopper (1990)
+Liero (1999)
+Lion (1995)
+Lion King, The (1994)
+Litil Divil (1993)
+Lost Treasures of Infocom vol. I & II (provides Zork I-III and many other text adventures) - [missing from eXoDOS?]
+Lost Vikings, The (1993)
+MAX - Mechanzied Assault and Exploration (1996)
+Major Stryker (1993)
+Maniac Mansion (1987)
+Maniac Mansion Enhanced (1988)
 Mario and Luigi (2001) (Please Note: I add this to the wish-list, because I can see it in the "Remove" list..)
-Martian Memorandum
+Martian Memorandum (1991) - [Tex Murphy Series]
 Master of Magic
 MegaTraveller 1: The Zhodani Conspiracy
 MegaTraveller 2: Quest for the Ancients
@@ -260,6 +257,7 @@ Monster Bash
 NHL Hockey '95
 NHL '96
 North and South
+Norse by Norse West - The Return of the Lost Vikings (1997)
 Nuclear War
 Omega (Origin)
 OMF 2097
