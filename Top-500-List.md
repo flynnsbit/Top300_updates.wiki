@@ -250,10 +250,13 @@ MegaTraveller 1 - The Zhodani Conspiracy (1990)
 MegaTraveller 2 - Quest for the Ancients (1991)
 Menzoberranzan (1994)
 Metal Gear (1990)
-Might and Magic III - The Isles of Terra
-Might and Magic IV - Clouds of Xeen
-Might and Magic V - Darkside of Xeen (4 and 5 can be combined into one game "World of Xeen" if installed in the same directory too)
-Monster Bash
+Might and Magic - Book 1 (1986)
+Might and Magic - Swords of Xeen (1995)
+Might and Magic 2 - Gates to Another World (1988)
+Might and Magic 3 - Isles of Terra (1991)
+Might and Magic 4 - Clouds of Xeen (1992)
+Might and Magic 5 - Darkside of Xeen (1993) (4/5 can be combined = "Might and Magic 4+5 - World of Xeen (1994)" if installed same directory too)
+Monster Bash (1993)
 NHL Hockey '95
 NHL '96
 North and South
