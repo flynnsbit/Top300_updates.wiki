@@ -2,9 +2,7 @@
 -----------------------------------
 Add: cognitivegears
 -----------------------------------
-Battle Chess 2 - Chinese Chess (1990)
-Battle Chess 4000 (1992)
-BattleTech - The Crescent Hawk's Revenge (1990)
+
 Codename ICEMAN (1989)
 Companions of Xanth (1993)
 Fire Hawk - Thexder - The Second Contact (1990)
@@ -113,7 +111,7 @@ WaxWorks (1992)
 
 
 -----------------------------------
-Add: Top 500 Add-On List (Please Don't Remove Anything From This List)
+Add: Top 500 Add-On List (NEW)
 -----------------------------------
 11th Hour, The (1995)
 4-D Boxing (1991)
@@ -137,7 +135,10 @@ Bard's Tale, The: Tales Of The Unknown (1987)
 Bard's Tale II, The: The Destiny Knight (1988)
 Bard's Tale III, The: Thief Of Fate (1990)
 Battle Chess (1988)
+Battle Chess 2 - Chinese Chess (1990)
+Battle Chess 4000 (1992)
 BattleTech - The Crescent Hawk's Inception (1988)
+BattleTech - The Crescent Hawk's Revenge (1990)
 Beneath a Steel Sky (1994)
 Betrayal at Krondor (1993)
 Bio Menace (1993)
