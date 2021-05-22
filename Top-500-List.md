@@ -312,28 +312,32 @@ Slicks n Slide (1993)
 Solar Winds - Galaxy (1993)
 Solar Winds - The Escape (?)
 Soldiers of Fortune (1994) [The Chaos Engine]
-Space Ace
-Space Hulk
-Space Quest 2
-Space Quest 3
-Space Rogue
-Spellcasting 101: Sorcerers get all the girls
-Spellcasting 102: The Sorcerer's Appliance
-Spellcasting 103: Spring Break
-Star Goose
-Star Trek: The Next Generation - A Final Unity
-Steel Panthers
-Stormlord
-Street Racer (Test first)
-Street Rod
-Street Rod 2
-Stronghold
-Stunt Car Racer
-Stunt Island
-SubWar 2050
-Supaplex
-Superfrog
-Superhero League of Hoboken
+Space Ace (1994)
+Space Hulk (1993)
+Space Quest - The Lost Chapter (2001)
+Space Quest II - Vohauls Revenge (1987)
+Space Quest III - The Pirates of Pestulon (1989)
+Space Quest VI - Roger Wilco in the Spinal Frontier (1995)
+Space Rogue (1989)
+Spellcasting 101 - Sorcerers Get All the Girls (1990)
+Spellcasting 201 - The Sorcerers Appliance (1991)
+Spellcasting 301 - Spring Break (1992)
+Stargoose Warrior (1989)
+Star Trek The Next Generation - A Final Unity (1995)
+Steel Panthers (1995)
+Steel Panthers II - Modern Battles (1996)
+Steel Panthers III - Brigade Command (1939-1999) (1997)
+Stormlord (1989)
+Street Racer (1997) (Test first)
+Street Rod (1989)
+Street Rod 2 The Next Generation (1991)
+Stronghold (1993)
+Stunt Track Racer (1989)
+Stunt Island (1992)
+Subwar 2050 (CD-ROM) (1994)
+Supaplex (1991)
+Superfrog (1994)
+Superhero League of Hoboken (1994)
 Teenage Mutant Ninja Turtles: Manhattan Missions
 Terminal Velocity
 Test Drive 2 - The Duel
