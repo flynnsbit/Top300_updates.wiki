@@ -58,6 +58,7 @@ Dangerous Dave in Copyright Infringement (1990)
 Dangerous Dave in the Deserted Pirate's Hideout (1990)
 Deja Vu: A Nightmare Comes True (1985)
 Deja Vu II: Lost in Las Vegas (1988)
+Duke Nukem's Penthouse Paradise (1997)
 Elvira: Mistress of the Dark (1990)
 Elvira II: The Jaws of Cerberus (1991)
 Fascination (1991)
@@ -147,6 +148,7 @@ Blade Runner (Westwood)
 Blockout (1989)
 Blood (1997)
 Bloodnet (1993)
+Bomberman (1992) - [Dyna Blaster]
 Boot, Das - German U-Boat Simulation (1990)
 Brain Dead 13 (1995)
 Buck Rogers - Matrix Cubed (1992)
@@ -180,24 +182,24 @@ Dragon's Lair II - Time Warp (1990)
 Dragon's Lair III - The Curse of Mordread (1992)
 Dreamweb CD (1994)
 Duke Nukem II (1993)
-Dungeon Hack
-Dungeon Keeper
-Dungeon Master
-Dungeon Master ‚Lord Chaos strikes back‘
-Dungeon Master II: Skullkeep
-Dyna Blaster
-Earth 2140
-Eco Quest 1
-Eco Quest 2
-Ecstatica
-EGA Trek
+Dungeon Hack (1993)
+Dungeon Keeper (1997)
+Dungeon Master (1989)
+Dungeon Master II - The Legend of Skullkeep (1994)
+Dungeon Master ‚Lord Chaos strikes back‘ (?)
+Earth 2140 (1997)
+EcoQuest 1 - The Search for Cetus (1991)
+EcoQuest 2 - Lost Secret of the Rainforest (1993)
+Ecstatica (1994)
+Ecstatica 2 (1996)
+EGATrek (1992)
 Elder Scrolls, The: Arena (1994)
 Elder Scrolls, The: Daggerfall (1996)
-Elite-plus
-Ernie's Big Splash
-Fade to Black
+Elite Plus (1991)
+Ernie's Big Splash (?)
+Fade to Black (1995)
 Fallout (1997)
-Fallout 2
+Fallout 2 (?)
 Fast Attack
 Flashback (1992)
 Flight of the Amazon Queen
@@ -681,6 +683,8 @@ Chessmaster 2000
 Constructor
 DOOM (1993) - (The Ultimate DOOM makes this version obsolete)
 Duke Nukem 3D (1996) - (Duke Nukem 3D: Atomic Edition makes this version obsolete)
+Dungeon Master ‚Lord Chaos strikes back‘ (Not available on DOS)
+Fallout 2 (Not available on DOS)
 The Incredible Machines 1-2
 King's Quest I - Quest for the Crown VGA (1990)
 Lion King, The (1994)
