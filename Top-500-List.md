@@ -52,6 +52,7 @@ Codename ICEMAN (1989)
 Commander Keen - Keen Dreams (1993)
 Conquests of Camelot - The Search for the Grail (1990)
 Cruise for a Corpse (1991)
+Cryptic Passage for Blood (1997)
 Dangerous Dave in Copyright Infringement (1990)
 Dangerous Dave in the Deserted Pirate's Hideout (1990)
 Deja Vu: A Nightmare Comes True (1985)
@@ -143,8 +144,8 @@ Beneath a Steel Sky (1994)
 Betrayal at Krondor (1993)
 Bio Menace (1993)
 Blade Runner (Westwood)
-Blockout
-Blood
+Blockout (1989)
+Blood (1997)
 Bloodnet
 Brain Dead 13
 Broken Sword (aka Circle of Blood)
