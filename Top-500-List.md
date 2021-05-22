@@ -82,7 +82,7 @@ Mixed-Up Fairy Tales (1991)
 Mixed-Up Mother Goose (1991)
 Nightmare on Elm Street, A (1989)
 Nitemare-3D (1994)
-Pandora Directive, The (1996)
+Pandora Directive, The (1996) - [Tex Murphy Series]
 Pepper's Adventures in Time (1993)
 Personal Nightmare (1989)
 Phantasmagoria (1995)
@@ -245,11 +245,11 @@ Maniac Mansion (1987)
 Maniac Mansion Enhanced (1988)
 Mario and Luigi (2001) (Please Note: I add this to the wish-list, because I can see it in the "Remove" list..)
 Martian Memorandum (1991) - [Tex Murphy Series]
-Master of Magic
-MegaTraveller 1: The Zhodani Conspiracy
-MegaTraveller 2: Quest for the Ancients
-Menzoberranzan
-Metal Gear
+Master of Magic (1994)
+MegaTraveller 1 - The Zhodani Conspiracy (1990)
+MegaTraveller 2 - Quest for the Ancients (1991)
+Menzoberranzan (1994)
+Metal Gear (1990)
 Might and Magic III - The Isles of Terra
 Might and Magic IV - Clouds of Xeen
 Might and Magic V - Darkside of Xeen (4 and 5 can be combined into one game "World of Xeen" if installed in the same directory too)
