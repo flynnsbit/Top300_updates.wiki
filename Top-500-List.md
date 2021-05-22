@@ -124,24 +124,24 @@ Add:
 Aces of the Deep (1994)
 Adventures of Captain Comic, The (1988)
 Afterlife (1996)
-Alien Breed
-Alien Breed: Tower Assault
-Alien Legacy
-Alien Trilogy
+Alien Breed (1993)
+Alien Breed - Tower Assault (1994)
+Alien Legacy (1994)
+Alien Trilogy (1996)
 Alley Cat (1984)
-Autoduel
-Avalon Hill's Advanced Civilization
+Autoduel (1988)
+Advanced Civilization (1995)
 Armor Alley (1991)
-Armored Fist
-B-17 Flying Fortress
+Armored Fist (1994)
+B-17 Flying Fortress (1992)
 Bard's Tale, The: Tales Of The Unknown (1987)
 Bard's Tale II, The: The Destiny Knight (1988)
 Bard's Tale III, The: Thief Of Fate (1990)
 Battle Chess (1988)
-Battletech: The Crescent Hawk's Inception
-Beneath a Steel Sky
-Betrayal at Krondor
-Bio Menace
+BattleTech - The Crescent Hawk's Inception (1988)
+Beneath a Steel Sky (1994)
+Betrayal at Krondor (1993)
+Bio Menace (1993)
 Blade Runner (Westwood)
 Blockout
 Blood
@@ -669,6 +669,7 @@ Fallout (1990)
 Discworld 2
 4D Prince of Persia
 Arkanoid II
+Blade Runner (Windows Game)
 Brix 2-4
 Chessmaster 2000
 Constructor
@@ -685,5 +686,6 @@ Street Fighter II (1992)
 Street Fighter II The World Warrior (1993)
 Super Street Fighter II (1996)
 Super Street Fighter II Turbo (1995)
+Thief (Requires Pentium and GPU)
 
 ```
