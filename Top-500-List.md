@@ -16,25 +16,30 @@ Codename: ICEMAN
 Companions of Xanth
 The Hunt for the Red October
 
+
 -----------------------------------
 Check/Add: meauxdal
 -----------------------------------
 Microsoft Flight Simulator 4.0b (5.1 already present, 4.0b may run better)
+
 
 -----------------------------------
 Add: Hedders
 -----------------------------------
 Realms Of The Haunting
 
+
 -----------------------------------
 Add: terse
 -----------------------------------
 Commander Blood (working?)
 
+
 -----------------------------------
 Add: iain
 -----------------------------------
 Gene Wars
+
 
 -----------------------------------
 Add: Starships
@@ -103,6 +108,8 @@ Terminator 2029, The - Deluxe CD Edition (1994)
 Time Gate - Knight's Chase (1995)
 Uninvited (1986)
 WaxWorks (1992)
+
+
 
 KKND
 
