@@ -19,25 +19,25 @@ Thexder (1987)
 -----------------------------------
 Check/Add: meauxdal
 -----------------------------------
-Microsoft Flight Simulator 4.0b (5.1 already present, 4.0b may run better)
+Microsoft Flight Simulator (v4.0) (1989) - [5.1 already present, 4.0b may run better]
 
 
 -----------------------------------
 Add: Hedders
 -----------------------------------
-Realms Of The Haunting
+Realms of the Haunting (1997)
 
 
 -----------------------------------
 Add: terse
 -----------------------------------
-Commander Blood (working?)
+Commander Blood (1994)
 
 
 -----------------------------------
 Add: iain
 -----------------------------------
-Gene Wars
+Genewars (1996)
 
 
 -----------------------------------
