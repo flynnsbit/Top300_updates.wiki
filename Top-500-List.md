@@ -200,28 +200,27 @@ Ernie's Big Splash (?)
 Fade to Black (1995)
 Fallout (1997)
 Fallout 2 (?)
-Fast Attack
-Flashback (1992)
-Flight of the Amazon Queen
-Formula 1: Grand-Prix
-Future Wars
+Fast Attack High Tech Submarine Warfare (1996)
+Flashback - The Quest for Identity (1993)
+Flight of the Amazon Queen (1995)
+Future Wars (1989)
 Gladiator (1995)
-God of Thunder
-Gods
-Golden Axe
-Gran Prix 2
-Grand theft auto
-Gunship 2000
-Hardball III
-Harvester
-Heretic: Shadow of the Serpent Riders
-History Line: 1914-1918
-Hitchhiker's Guide to the Galaxy, The
-Hockey League Simulator 2
-I Have No Mouth, and I Must Scream
-Indianapolis 500: The Simulation
-IndyCar Racing
-It Came from the Desert
+God of Thunder (1993)
+Gods (1991)
+Golden Axe (1990)
+Grand Prix 2 (1995)
+Grand Theft Auto (1997)
+Gunship 2000 (CD-ROM Edition) (1993)
+HardBall III (1992)
+Harvester (1996)
+Heretic - Shadow of the Serpent Riders (1996)
+Historyline 1914-1918 (1992)
+Hitchhiker's Guide to the Galaxy, The (1984)
+Hockey League Simulator II (1992)
+I Have No Mouth and I Must Scream (1995)
+Indianapolis 500 The Simulation (1989)
+IndyCar Racing (1993)
+It Came from the Desert (1990)
 Lamborghini - American Challenge (1992) - [Crazy Cars III]
 Laura Bow 1 - The Colonel's Bequest (1989)
 Laura Bow 2 - The Dagger of Amon Ra (1992)
@@ -350,6 +349,7 @@ Warlords II or Warlords II Deluxe (by SSG)
 Wayne Gretzky Hockey 3
 Windwalker
 Wolf
+World Circuit (1992) - [Formula One Grand Prix]
 Worlds of Ultima: The Savage Empire
 Wreckin Crew (Test First)
 Z (1996)
