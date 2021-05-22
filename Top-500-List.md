@@ -89,6 +89,7 @@ Phantasmagoria (1995)
 Phantasmagoria 2 - A Puzzle of the Flesh (1996)
 Police Quest 1 - In Pursuit of the Death Angel (1987)
 Police Quest SWAT (1995)
+Quarantine II - Road Warrior (1995)
 Rama (1996)
 Rescue Rover (1991)
 Rescue Rover 2 (1991)
@@ -257,31 +258,33 @@ Might and Magic 3 - Isles of Terra (1991)
 Might and Magic 4 - Clouds of Xeen (1992)
 Might and Magic 5 - Darkside of Xeen (1993) (4/5 can be combined = "Might and Magic 4+5 - World of Xeen (1994)" if installed same directory too)
 Monster Bash (1993)
-NHL Hockey '95
-NHL '96
-North and South
+NHL 95 (1994)
+NHL 96 (1995)
+North and South (1990)
 Norse by Norse West - The Return of the Lost Vikings (1997)
-Nuclear War
-Omega (Origin)
-OMF 2097
+Nuclear War (1989)
+Omega (1989)
+One Must Fall 2097 (1994)
 Overkill (1992)
-Pinball Dreams
+Pinball Dreams (1992)
+Pinball Dreams II (1994)
 Pinball Fantasies (1992)
 Pinball Illusions (1995)
-Pirates! Gold
-Pizza Tycoon
-Police Quest II: The Vengeance (1988)
-Police Quest 4
-Privateer 2: The Darkening (may not be possible)
-Pushover
-Quest for Glory II: Trial by Fire
-Quest for Glory III: The Wages of War
-Quest for Glory IV: Shadows of Darkness (CD/talkie version)
-Quarantine
-Race Drivin'
-Rally Sport
-Red Alert
-Rise of the Dragon
+Pirates! Gold (1993)
+Pizza Tycoon (1994)
+Police Quest 2 - The Vengeance (1988)
+Police Quest 4 - Open Season (1993)
+Privateer (1984)
+Privateer 2 The Darkening (Special Edition) (1996) (may not be possible)
+Pushover (1992)
+Quest for Glory II - Trial by Fire (1990)
+Quest for Glory III - Wages of War (1992)
+Quest for Glory IV - Shadows of Darkness (1993)
+Quest for Glory 412 - So You Thought You Were A Hero (2001)
+Quarantine (1994)
+Race Drivin' (1992)
+Rally Sport (1996)
+Rise of the Dragon (1990)
 Robinson's Requiem
 Rusty (originally a PC-88 game ported to DOS, in the mold of the original Castlevania games)
 RollerCoaster Tycoon 2
