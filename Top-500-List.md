@@ -2,19 +2,18 @@
 -----------------------------------
 Add: cognitivegears
 -----------------------------------
-Thexder
-Thexder 2 (Fire Hawk: Thexder – The Second Contact)
-Battle Chess II: Chinese Chess
-Battle Chess 4000
-Master of Orion
-Test Drive III: The Passion
-Rogue
-Lode Runner
-Pinball Construction Set
-BattleTech: The Crescent Hawk's Revenge
-Codename: ICEMAN
-Companions of Xanth
-The Hunt for the Red October
+Battle Chess 2 - Chinese Chess (1990)
+Battle Chess 4000 (1992)
+BattleTech - The Crescent Hawk's Revenge (1990)
+Codename ICEMAN (1989)
+Companions of Xanth (1993)
+Fire Hawk - Thexder - The Second Contact (1990)
+Hunt for Red October, The (1990)
+Lode Runner (1983)
+Pinball Construction Set (1985)
+Rogue (1983)
+Test Drive III The Passion (1990)
+Thexder (1987)
 
 
 -----------------------------------
@@ -71,6 +70,7 @@ James Bond 007: The Stealth Affair (1990)
 Jones in the Fast Lane (Enhanced CD-ROM) (1992)
 Laura Bow 1 - The Colonel's Bequest (1989)
 Laura Bow 2 - The Dagger of Amon Ra (1992)
+Lode Runner Live (1995)
 Lost in Time (1993)
 Lure of the Temptress (1992)
 Manhunter 1 - New York (1988)
