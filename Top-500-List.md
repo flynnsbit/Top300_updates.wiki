@@ -47,6 +47,7 @@ Alone in the Dark 2 (1993)
 Alone in the Dark 3 (1994)
 Bargon Attack (1992)
 Blue Force (1993)
+Buck Rogers - Planet of Zoom (1984)
 Captain Comic II - Fractured Reality (1990)
 Codename ICEMAN (1989)
 Commander Keen - Keen Dreams (1993)
@@ -70,8 +71,6 @@ Hugo II: Whodunit? (1991) - [Hugo 2 - Whodunit (1991).zip]
 Hugo III: Jungle of Doom! (1992) - [Hugo 3 - Jungle of Doom (1992).zip]
 James Bond 007: The Stealth Affair (1990)
 Jones in the Fast Lane (Enhanced CD-ROM) (1992)
-Laura Bow 1 - The Colonel's Bequest (1989)
-Laura Bow 2 - The Dagger of Amon Ra (1992)
 Lode Runner Live (1995)
 Lost in Time (1993)
 Lure of the Temptress (1992)
@@ -123,6 +122,7 @@ Add:
 4D Sport Driving (?)
 688 Attack Sub (1989)
 Aces of the Deep (1994)
+Advanced Civilization (1995) - [Expansion to Sid Meier's Civilization]
 Adventures of Captain Comic, The (1988)
 Afterlife (1996)
 Alien Breed (1993)
@@ -146,23 +146,23 @@ Bio Menace (1993)
 Blade Runner (Westwood)
 Blockout (1989)
 Blood (1997)
-Bloodnet
-Brain Dead 13
-Broken Sword (aka Circle of Blood)
-Buck Rogers: Matrix Cubed
-Bumpy's Arcade Fantasy
-C-Dogs
-Caesar II
+Bloodnet (1993)
+Brain Dead 13 (1995)
+Buck Rogers - Matrix Cubed (1992)
+Bumpy's Arcade Fantasy (1992)
+C-Dogs (2000)
+Caesar (1992)
+Caesar 2 (1995)
 Ceasar III
-Car and Driver 
-Castles
-Castle of Dr Brain (1991)
-Chaos Engine, The
-Chronicles of the Sword
-Chuck Yeager's Air Combat  
-Circuit's Edge
-Civilization
-Colonel's Bequest
+Car and Driver (1992)
+Castles (1991)
+Castles - The Northern Campaign (1991)
+Castles 2 - Siege and Conquest (1992)
+Castle of Dr. Brain (1991)
+Chronicles of the Sword (1996)
+Chuck Yeager's Air Combat (1991)
+Circle of Blood (1996) - [Broken Sword: The Shadow of the Templars]
+Circuit's Edge (1990)
 Conquest of the New World Deluxe Edition
 CONQUESTS OF THE LONGBOW: The Legend of Robin Hood
 Comanche: Maximum Overkill 
@@ -171,7 +171,6 @@ Crazy Cars 3
 Crusader: No Remorse
 Crusader: No Regret
 CyberMage: Darklight Awakening
-Dagger of Amon Ra
 Darklands
 Das Boot
 Deathtrack
@@ -221,6 +220,8 @@ I Have No Mouth, and I Must Scream
 Indianapolis 500: The Simulation
 IndyCar Racing
 It Came from the Desert
+Laura Bow 1 - The Colonel's Bequest (1989)
+Laura Bow 2 - The Dagger of Amon Ra (1992)
 Legends of Valour
 Lighthouse: The Dark Being
 Lychnis
@@ -283,6 +284,7 @@ RollerCoaster Tycoon 2
 Sango Fighter
 Secret of Monkey Island 2, The
 Sid & Al's Incredible Toons (1994)
+Sid Meier's Civilization (1991)
 Sid Meier's Colonization
 Siege
 Silpheed
@@ -296,6 +298,7 @@ Skyroads
 Slam Tilt (1996)
 Slicks 'n' Slide
 Solar Winds: The Escape 
+Soldiers of Fortune (1994) [The Chaos Engine]
 Space Ace
 Space Hulk
 Space Quest 2
@@ -672,6 +675,7 @@ Discworld 2
 Arkanoid II
 Blade Runner (Windows Game)
 Brix 2-4
+Ceasar III (Windows Game)
 Chessmaster 2000
 Constructor
 The Incredible Machines 1-2
