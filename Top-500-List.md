@@ -117,10 +117,9 @@ KKND
 Add: 
 
 11th Hour, The (1995)
-4D Sports Boxing
-4D Sport Driving
-688 Attack Sub
-A-10 Tank Killer
+4-D Boxing (1991)
+4D Sport Driving (?)
+688 Attack Sub (1989)
 Aces of the deep
 Adventures of Captain Comic
 Afterlife (1996)
@@ -175,11 +174,7 @@ Darklands
 Das Boot
 Deathtrack
 Defender of the Crown
-Descent (1995)
-Descent II (1996)
 Disney's Aladdin
-DOOM (1993)
-DOOM II (1994)
 Dragon's Lair
 Dreamweb
 Duck Tales
@@ -206,7 +201,6 @@ Fast Attack
 Flashback (1992)
 Flight of the Amazon Queen
 Formula 1: Grand-Prix
-Frontier: Elite 2
 Future Wars
 Gladiator (1995)
 God of Thunder
@@ -244,8 +238,6 @@ Lost Treasures of Infocom vol. I & II (provides Zork I-III and many other text a
 Lost Vikings
 Lost Vikings 2
 M.A.X
-Magic Carpet 2 - The Netherworlds (1995)
-Magic Carpet Plus (1995)
 Major Striker
 Maniac Mansion
 Mario and Luigi (2001) (Please Note: I add this to the wish-list, because I can see it in the "Remove" list..)
@@ -265,7 +257,6 @@ North and South
 Nuclear War
 Omega (Origin)
 OMF 2097
-Out of This World (1991)
 Overkill (1992)
 Pinball Dreams
 Pinball Fantasies (1992)
@@ -274,7 +265,6 @@ Pirates! Gold
 Pizza Tycoon
 Police Quest II: The Vengeance (1988)
 Police Quest 4
-Prince of Persia (1990)
 Privateer 2: The Darkening (may not be possible)
 Pushover
 Quest for Glory II: Trial by Fire
@@ -339,7 +329,6 @@ T.F.X.
 Tony LaRussa Baseball II (w/ 1992 Players, Stadium, Fantasy Draft expansions)
 Toonstruck
 Track Attack (Test First)
-Turrican II: The Final Fight
 TV Sports: BasketBall
 Times of Lore
 Ultima: Worlds of Adventure 2: Martian Dreams
@@ -360,7 +349,6 @@ Zak McKracken and the Alien Mindbenders
 Zone 66
 Zool 1
 Zool 2
-Zork I - The Great Underground Empire (1980)
 
 ```
 
