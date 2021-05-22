@@ -257,6 +257,7 @@ Might and Magic 2 - Gates to Another World (1988)
 Might and Magic 3 - Isles of Terra (1991)
 Might and Magic 4 - Clouds of Xeen (1992)
 Might and Magic 5 - Darkside of Xeen (1993) (4/5 can be combined = "Might and Magic 4+5 - World of Xeen (1994)" if installed same directory too)
+Monkey Island 2 - LeChuck's Revenge (1991)
 Monster Bash (1993)
 NHL 95 (1994)
 NHL 96 (1995)
@@ -285,26 +286,31 @@ Quarantine (1994)
 Race Drivin' (1992)
 Rally Sport (1996)
 Rise of the Dragon (1990)
-Robinson's Requiem
-Rusty (originally a PC-88 game ported to DOS, in the mold of the original Castlevania games)
-RollerCoaster Tycoon 2
-Sango Fighter
-Secret of Monkey Island 2, The
-Sid & Al's Incredible Toons (1994)
+Robinson's Requiem (1994)
+Rusty (1993) (originally a PC-88 game ported to DOS, in the mold of the original Castlevania games)
+RollerCoaster Tycoon 2 (?)
+Sango Fighter (1993)
+Sango Fighter 2 (1995)
+Sid and Al's Incredible Toons (1993)
 Sid Meier's Civilization (1991)
-Sid Meier's Colonization
-Siege
-Silpheed
-Sim Ant
-SimCity Classic (1992, MT-32 support)
-Sim Golf
-Sim Tower
-Simon The Sorcerer 1
-Simon The Sorcerer 2
-Skyroads
-Slam Tilt (1996)
-Slicks 'n' Slide
-Solar Winds: The Escape 
+Sid Meier's Colonization (1994)
+Siege (1992)
+Silpheed (1988)
+SimAnt - The Electronic Ant Colony (1991)
+SimCity (1989)
+SimCity Classic (1994)
+SimCity Enhanced CD-ROM (1993)
+SimCity 2000 - CD Collection (1994)
+Sim Golf (?)
+Sim Tower (?)
+Simon the Sorcerer (1993)
+Simon the Sorcerer II - The Lion, the Wizard and the Wardrobe (1995)
+SkyRoads (1993)
+SkyRoads Xmas Special (1994)
+Slam Tilt (?)
+Slicks n Slide (1993)
+Solar Winds - Galaxy (1993)
+Solar Winds - The Escape (?)
 Soldiers of Fortune (1994) [The Chaos Engine]
 Space Ace
 Space Hulk
@@ -697,6 +703,10 @@ NASCAR Racing 1 and 2
 Star Trek - Judgement Rites CD (1993)
 Mortal Kombat Trilogy (1997)
 Oddworld - Abe's Oddysee (1997)
+RollerCoaster Tycoon 2 (Not available on DOS)
+Sim Golf (Not available on DOS)
+Sim Tower (Not available on DOS)
+Slam Tilt (Not available on DOS)
 Super Mario World DX (2002)
 Street Fighter (1988)
 Street Fighter II (1992)
