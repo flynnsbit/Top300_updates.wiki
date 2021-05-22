@@ -224,16 +224,17 @@ It Came from the Desert (1990)
 Lamborghini - American Challenge (1992) - [Crazy Cars III]
 Laura Bow 1 - The Colonel's Bequest (1989)
 Laura Bow 2 - The Dagger of Amon Ra (1992)
-Legends of Valour
-Lighthouse: The Dark Being
-Lychnis
-K.G.B.
-Leisure Suit Larry in the Land of the Lounge Lizards (original: 1987; remake: 1991)
-Leisure Suit Larry Goes Looking for Love (in Several Wrong Places) (1988)
-Leisure Suit Larry III: Passionate Patti in Pursuit of the Pulsating Pectorals (1989)
-Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work (1991)
-Leisure Suit Larry 6: Shape Up or Slip Out! (1993, CD version in 1994)
-Leisure Suit Larry: Love for Sail! (1996)
+Legends of Valour (1992)
+Lighthouse - The Dark Being (1996)
+Lychnis (1994)
+KGB (1992)
+Leisure Suit Larry 1 - Land of the Lounge Lizards (1987)
+Leisure Suit Larry 1 - Land of the Lounge Lizards VGA (1991)
+Leisure Suit Larry 2 - Goes looking for Love in Several Wrong Places (1988)
+Leisure Suit Larry 3 - Passionate Patti in Pursuit of the Pulsating Pectorals (1989)
+Leisure Suit Larry 5 - Passionate Patti Does a Little Undercover Work (1991)
+Leisure Suit Larry 6 - Shape Up or Slip Out (1993)
+Leisure Suit Larry 7 - Love for Sail (1996)
 LHX Attack Chopper
 Liero
 Lion
