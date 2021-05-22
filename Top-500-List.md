@@ -1,6 +1,7 @@
 ```txt
-
-add: cognitivegears
+-----------------------------------
+Add: cognitivegears
+-----------------------------------
 Thexder
 Thexder 2 (Fire Hawk: Thexder – The Second Contact)
 Battle Chess II: Chinese Chess
