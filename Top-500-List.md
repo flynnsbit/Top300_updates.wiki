@@ -16,20 +16,93 @@ Codename: ICEMAN
 Companions of Xanth
 The Hunt for the Red October
 
-
-
-
-check/add: meauxdal
+-----------------------------------
+Check/Add: meauxdal
+-----------------------------------
 Microsoft Flight Simulator 4.0b (5.1 already present, 4.0b may run better)
 
-add: Hedders
+-----------------------------------
+Add: Hedders
+-----------------------------------
 Realms Of The Haunting
 
-add: terse
+-----------------------------------
+Add: terse
+-----------------------------------
 Commander Blood (working?)
 
-add: iain
+-----------------------------------
+Add: iain
+-----------------------------------
 Gene Wars
+
+-----------------------------------
+Add: Starships
+-----------------------------------
+Alone in the Dark 2 (1993)
+Alone in the Dark 3 (1994)
+Bargon Attack (1992)
+Blue Force (1993)
+Codename ICEMAN (1989)
+Commander Keen - Keen Dreams (1993)
+Conquests of Camelot - The Search for the Grail (1990)
+Cruise for a Corpse (1991)
+Dangerous Dave in Copyright Infringement (1990)
+Dangerous Dave in the Deserted Pirate's Hideout (1990)
+Deja Vu: A Nightmare Comes True (1985)
+Deja Vu II: Lost in Las Vegas (1988)
+Elvira: Mistress of the Dark (1990)
+Elvira II: The Jaws of Cerberus (1991)
+Fascination (1991)
+Freddy Pharkas Frontier Pharmacist (1993)
+Geisha (1990)
+Gold Rush! (1988)
+Hell: A Cyberpunk Thriller (1994)
+Hoyle Official Book of Games - Volume 1 (1989)
+Hugo's House of Horrors (1990)
+Hugo II: Whodunit? (1991) - [Hugo 2 - Whodunit (1991).zip]
+Hugo III: Jungle of Doom! (1992) - [Hugo 3 - Jungle of Doom (1992).zip]
+James Bond 007: The Stealth Affair (1990)
+Jones in the Fast Lane (Enhanced CD-ROM) (1992)
+Laura Bow 1 - The Colonel's Bequest (1989)
+Laura Bow 2 - The Dagger of Amon Ra (1992)
+Lost in Time (1993)
+Lure of the Temptress (1992)
+Manhunter 1 - New York (1988)
+Manhunter 2 - San Francisco (1989)
+Maniac Mansion Enhanced (1988)
+Master Levels for DOOM II (1995)
+Mixed-Up Fairy Tales (1991)
+Mixed-Up Mother Goose (1991)
+Nightmare on Elm Street, A (1989)
+Nitemare-3D (1994)
+Pandora Directive, The (1996)
+Pepper's Adventures in Time (1993)
+Personal Nightmare (1989)
+Phantasmagoria (1995)
+Phantasmagoria 2 - A Puzzle of the Flesh (1996)
+Police Quest 1 - In Pursuit of the Death Angel (1987)
+Police Quest SWAT (1995)
+Rama (1996)
+Rescue Rover (1991)
+Rescue Rover 2 (1991)
+Return to Ringworld (1994)
+Ringworld - Revenge of the Patriarch (1992)
+Shadow Knights (1990)
+Shadow Warrior (1997)
+Skate or Die (1988)
+Ski or Die (1990)
+SkyNET (1996)
+Slam 'N Jam '96 featuring Magic N Kareem (1997)
+Slordax - The Unknown Enemy (1991)
+Star Trek Borg (1996)
+Star Trek Deep Space 9 - Harbinger (1995)
+Tempest 2000 (1996)
+Terminator, The - Future Shock (1995)
+Terminator 2029, The - Deluxe CD Edition (1994)
+Time Gate - Knight's Chase (1995)
+Uninvited (1986)
+WaxWorks (1992)
 
 KKND
 
@@ -54,6 +127,9 @@ Avalon Hill's Advanced Civilization
 Armor Alley (1991)
 Armored Fist
 B-17 Flying Fortress
+Bard's Tale, The: Tales Of The Unknown (1987)
+Bard's Tale II, The: The Destiny Knight (1988)
+Bard's Tale III, The: Thief Of Fate (1990)
 Battle Chess (1988)
 Battletech: The Crescent Hawk's Inception
 Beneath a Steel Sky
@@ -112,6 +188,8 @@ Eco Quest 1
 Eco Quest 2
 Ecstatica
 EGA Trek
+Elder Scrolls, The: Arena (1994)
+Elder Scrolls, The: Daggerfall (1996)
 Elite-plus
 Ernie's Big Splash
 Fade to Black
@@ -244,10 +322,7 @@ Superhero League of Hoboken
 Teenage Mutant Ninja Turtles: Manhattan Missions
 Terminal Velocity
 Test Drive 2 - The Duel
-The Bard's Tale I,II,III
 The Cycles: International Grand Prix Racing
-The Elder Scrolls: Arena 
-The Elder Scrolls II: Daggerfall
 The Even More! Incredible Machine
 The Games: Summer Challenge
 The Games: Winter Challenge
