@@ -112,7 +112,7 @@ WaxWorks (1992)
 
 
 -----------------------------------
-Add: NEW Top 500 List
+Add: Top 500 Add-On List
 -----------------------------------
 11th Hour, The (1995)
 4-D Boxing (1991)
