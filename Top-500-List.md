@@ -224,7 +224,7 @@ Lost Treasures of Infocom vol. I & II (provides Zork I-III and many other text a
 Lost Vikings, The (1993)
 Lure of the Temptress (1992)
 Lychnis (1994)
-MAX - Mechanzied Assault and Exploration (1996)
+MadSpace (1997)
 Major Stryker (1993)
 Manhole, The (1988)
 Manhole, The - New and Enhanced (1992)
@@ -236,6 +236,7 @@ Mario and Luigi (2001) (Please Note: I add this to the wish-list, because I can 
 Martian Memorandum (1991) - [Tex Murphy Series]
 Master Levels for DOOM II (1995)
 Master of Magic (1994)
+MAX - Mechanzied Assault and Exploration (1996)
 Mega Man 3 - The Robots are Revolting (1992)
 MegaTraveller 1 - The Zhodani Conspiracy (1990)
 MegaTraveller 2 - Quest for the Ancients (1991)
