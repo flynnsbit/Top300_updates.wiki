@@ -9,13 +9,6 @@ Slam City with Scottie Pippen (1995)
 
 
 
-
-Lure of the Temptress (1992)
-Manhunter 1 - New York (1988)
-Manhunter 2 - San Francisco (1989)
-Master Levels for DOOM II (1995)
-Mixed-Up Fairy Tales (1991)
-Mixed-Up Mother Goose (1991)
 Nightmare on Elm Street, A (1989)
 Nitemare-3D (1994)
 Pandora Directive, The (1996) - [Tex Murphy Series]
@@ -46,6 +39,10 @@ Terminator 2029, The - Deluxe CD Edition (1994)
 Time Gate - Knight's Chase (1995)
 Uninvited (1986)
 WaxWorks (1992)
+
+
+
+
 
 
 --------------------------------------------
@@ -218,13 +215,17 @@ Lode Runner Live (1995)
 Lost in Time (1993)
 Lost Treasures of Infocom vol. I & II (provides Zork I-III and many other text adventures) - [missing from eXoDOS?]
 Lost Vikings, The (1993)
+Lure of the Temptress (1992)
 Lychnis (1994)
 MAX - Mechanzied Assault and Exploration (1996)
 Major Stryker (1993)
+Manhunter 1 - New York (1988)
+Manhunter 2 - San Francisco (1989)
 Maniac Mansion (1987)
 Maniac Mansion Enhanced (1988)
 Mario and Luigi (2001) (Please Note: I add this to the wish-list, because I can see it in the "Remove" list..)
 Martian Memorandum (1991) - [Tex Murphy Series]
+Master Levels for DOOM II (1995)
 Master of Magic (1994)
 Mega Man 3 - The Robots are Revolting (1992)
 MegaTraveller 1 - The Zhodani Conspiracy (1990)
@@ -238,6 +239,8 @@ Might and Magic 2 - Gates to Another World (1988)
 Might and Magic 3 - Isles of Terra (1991)
 Might and Magic 4 - Clouds of Xeen (1992)
 Might and Magic 5 - Darkside of Xeen (1993) (4/5 can be combined = "Might and Magic 4+5 - World of Xeen (1994)" if installed same directory too)
+Mixed-Up Fairy Tales (1991)
+Mixed-Up Mother Goose (1991)
 Monkey Island 2 - LeChuck's Revenge (1991)
 Monster Bash (1993)
 NHL 95 (1994)
