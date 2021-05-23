@@ -8,17 +8,6 @@ Slam City with Scottie Pippen (1995)
 
 
 
-Slam 'N Jam '96 featuring Magic N Kareem (1997)
-Slordax - The Unknown Enemy (1991)
-Star Trek Borg (1996)
-Star Trek Deep Space 9 - Harbinger (1995)
-Tempest 2000 (1996)
-Terminator, The - Future Shock (1995)
-Terminator 2029, The - Deluxe CD Edition (1994)
-Time Gate - Knight's Chase (1995)
-Uninvited (1986)
-WaxWorks (1992)
-
 
 
 
@@ -301,8 +290,10 @@ Ski or Die (1990)
 SkyNET (1996)
 SkyRoads (1993)
 SkyRoads Xmas Special (1994)
+Slam 'N Jam '96 featuring Magic N Kareem (1997)
 Slam Tilt (?)
 Slicks n Slide (1993)
+Slordax - The Unknown Enemy (1991)
 Solar Winds - Galaxy (1993)
 Solar Winds - The Escape (?)
 Soldiers of Fortune (1994) [The Chaos Engine]
@@ -317,6 +308,8 @@ Spellcasting 101 - Sorcerers Get All the Girls (1990)
 Spellcasting 201 - The Sorcerers Appliance (1991)
 Spellcasting 301 - Spring Break (1992)
 Stargoose Warrior (1989)
+Star Trek Borg (1996)
+Star Trek Deep Space 9 - Harbinger (1995)
 Star Trek The Next Generation - A Final Unity (1995)
 Steel Panthers (1995)
 Steel Panthers II - Modern Battles (1996)
@@ -335,7 +328,10 @@ Superhero League of Hoboken (1994)
 Teenage Mutant Ninja Turtles (1989)
 Teenage Mutant Ninja Turtles II - The Arcade Game (1991)
 Teenage Mutant Ninja Turtles - Manhattan Missions (1991)
+Tempest 2000 (1996)
 Terminal Velocity
+Terminator, The - Future Shock (1995)
+Terminator 2029, The - Deluxe CD Edition (1994)
 Test Drive (1987)
 Test Drive II - The Collection (1990)
 Test Drive III The Passion (1990)
@@ -347,6 +343,7 @@ The Games: Summer Challenge
 The Games: Winter Challenge
 Thief
 Third Reich (1996)
+Time Gate - Knight's Chase (1995)
 T.F.X.
 Tony LaRussa Baseball II (w/ 1992 Players, Stadium, Fantasy Draft expansions)
 Toonstruck
@@ -354,13 +351,15 @@ Track Attack (Test First)
 TV Sports: BasketBall
 Times of Lore
 Ultima: Worlds of Adventure 2: Martian Dreams
-Under a Killing Moon (if playable)
+Under a Killing Moon - [Tex Murphy Series]
+Uninvited (1986)
 Utopia The Creation of a Nation
 Versailles 1685
 Xenon 1
 Xenon 2
 Wacky Wheels
 Warlords II or Warlords II Deluxe (by SSG)
+WaxWorks (1992)
 Wayne Gretzky Hockey 3
 Where in Space is Carmen Sandiego (1993)
 Where in Time is Carmen Sandiego (1989)
