@@ -2,8 +2,7 @@
 --------------------------------------------
 Add: Please Add Suggestions Here...
 --------------------------------------------
-Crime Patrol (1994)
-Slam City with Scottie Pippen (1995)
+
 
 
 
@@ -93,6 +92,7 @@ Conquest of the New World Deluxe (1997)
 Conquests of Camelot - The Search for the Grail (1990)
 Conquests of the Longbow - The Legend of Robin Hood (1991)
 Contra (1988)
+Crime Patrol (1994)
 Cruise for a Corpse (1991)
 Crusader - No Regret (1996)
 Crusader - No Remorse (1995)
@@ -302,6 +302,7 @@ Quest for Glory 412 - So You Thought You Were A Hero (2001)
 Quarantine (1994)
 Quarantine II - Road Warrior (1995)
 Race Drivin' (1992)
+Raiden (1994)
 Rally Sport (1996)
 Rama (1996)
 Realms of the Haunting (1997)
@@ -340,6 +341,7 @@ Ski or Die (1990)
 SkyNET (1996)
 SkyRoads (1993)
 SkyRoads Xmas Special (1994)
+Slam City with Scottie Pippen (1995)
 Slam 'N Jam '96 featuring Magic N Kareem (1997)
 Slicks n Slide (1993)
 Slordax - The Unknown Enemy (1991)
