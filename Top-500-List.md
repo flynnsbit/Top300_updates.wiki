@@ -180,11 +180,13 @@ Hugo's House of Horrors (1990)
 Hugo II: Whodunit? (1991) - [Hugo 2 - Whodunit (1991).zip]
 Hugo III: Jungle of Doom! (1992) - [Hugo 3 - Jungle of Doom (1992).zip]
 Hunt for Red October, The (1990)
+Hyperspeed (1991)
 I Have No Mouth and I Must Scream (1995)
 Indiana Jones in Revenge of the Ancients (1987)
 Indiana Jones and the Last Crusade - The Action Game (1989)
 Indianapolis 500 The Simulation (1989)
 IndyCar Racing (1993)
+Inherit the Earth - Quest for the Orb (1994)
 Island of Dr. Brain (1992)
 It Came from the Desert (1990)
 James Bond 007: The Stealth Affair (1990)
