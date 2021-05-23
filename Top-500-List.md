@@ -741,6 +741,7 @@ Arkanoid II
 Brix 2-4
 Chessmaster 2000
 Constructor
+Descent (1995) - (Obsolete if Descent Anniversary Edition works, it includes this game, expansion pack, and extra levels)
 DOOM (1993) - (The Ultimate DOOM makes this version obsolete)
 Duke Nukem 3D (1996) - (Duke Nukem 3D: Atomic Edition makes this version obsolete)
 The Incredible Machines 1-2
