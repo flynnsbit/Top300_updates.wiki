@@ -2,14 +2,13 @@
 -----------------------------------
 Add: Please Add Suggestions Here...
 -----------------------------------
+Crime Patrol (1994)
+Slam City with Scottie Pippen (1995)
 
 
-Cruise for a Corpse (1991)
-Cryptic Passage for Blood (1997)
-Dangerous Dave in Copyright Infringement (1990)
-Dangerous Dave in the Deserted Pirate's Hideout (1990)
-Deja Vu: A Nightmare Comes True (1985)
-Deja Vu II: Lost in Las Vegas (1988)
+
+
+
 Duke Nukem's Penthouse Paradise (1997)
 Elvira: Mistress of the Dark (1990)
 Elvira II: The Jaws of Cerberus (1991)
@@ -132,12 +131,18 @@ Commander Keen - Keen Dreams (1993)
 Conquest of the New World Deluxe (1997)
 Conquests of Camelot - The Search for the Grail (1990)
 Conquests of the Longbow - The Legend of Robin Hood (1991)
+Cruise for a Corpse (1991)
 Crusader - No Regret (1996)
 Crusader - No Remorse (1995)
+Cryptic Passage for Blood (1997)
 CyberMage - Darklight Awakening (1995)
+Dangerous Dave in Copyright Infringement (1990)
+Dangerous Dave in the Deserted Pirate's Hideout (1990)
 Darklands (1992)
 Deathtrack (1989)
 Defender of the Crown CD-ROM (1987)
+Deja Vu: A Nightmare Comes True (1985)
+Deja Vu II: Lost in Las Vegas (1988)
 Disney's Aladdin (1994)
 Disney's Duck Tales - The Quest for Gold (1990)
 Dragon's Lair (1993)
