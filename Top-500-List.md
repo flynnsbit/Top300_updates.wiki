@@ -1,29 +1,5 @@
 ```txt
 -----------------------------------
-Check/Add: meauxdal
------------------------------------
-Microsoft Flight Simulator (v4.0) (1989) - [5.1 already present, 4.0b may run better]
-
-
------------------------------------
-Add: Hedders
------------------------------------
-Realms of the Haunting (1997)
-
-
------------------------------------
-Add: terse
------------------------------------
-Commander Blood (1994)
-
-
------------------------------------
-Add: iain
------------------------------------
-Genewars (1996)
-
-
------------------------------------
 Add: Starships
 -----------------------------------
 Alone in the Dark 2 (1993)
@@ -32,7 +8,6 @@ Bargon Attack (1992)
 Blue Force (1993)
 Buck Rogers - Planet of Zoom (1984)
 Captain Comic II - Fractured Reality (1990)
-Codename ICEMAN (1989)
 Commander Keen - Keen Dreams (1993)
 Conquests of Camelot - The Search for the Grail (1990)
 Cruise for a Corpse (1991)
@@ -152,6 +127,7 @@ Circuit's Edge (1990)
 Codename ICEMAN (1989)
 Comanche: Maximum Overkill (?)
 Companions of Xanth (1993)
+Commander Blood (1994)
 Conquest of the New World Deluxe (1997)
 Conquests of the Longbow - The Legend of Robin Hood (1991)
 Crusader - No Regret (1996)
@@ -190,6 +166,7 @@ Fire Hawk - Thexder - The Second Contact (1990)
 Flashback - The Quest for Identity (1993)
 Flight of the Amazon Queen (1995)
 Future Wars (1989)
+Genewars (1996)
 Gladiator (1995)
 God of Thunder (1993)
 Gods (1991)
@@ -244,6 +221,7 @@ MegaTraveller 1 - The Zhodani Conspiracy (1990)
 MegaTraveller 2 - Quest for the Ancients (1991)
 Menzoberranzan (1994)
 Metal Gear (1990)
+Microsoft Flight Simulator (v4.0) (1989) - [5.1 already present, 4.0b may run better]
 Might and Magic - Book 1 (1986)
 Might and Magic - Swords of Xeen (1995)
 Might and Magic 2 - Gates to Another World (1988)
@@ -279,6 +257,7 @@ Quest for Glory 412 - So You Thought You Were A Hero (2001)
 Quarantine (1994)
 Race Drivin' (1992)
 Rally Sport (1996)
+Realms of the Haunting (1997)
 Rise of the Dragon (1990)
 Robinson's Requiem (1994)
 Rogue (1983)
@@ -333,7 +312,9 @@ Subwar 2050 (CD-ROM) (1994)
 Supaplex (1991)
 Superfrog (1994)
 Superhero League of Hoboken (1994)
-Teenage Mutant Ninja Turtles: Manhattan Missions
+Teenage Mutant Ninja Turtles (1989)
+Teenage Mutant Ninja Turtles II - The Arcade Game (1991)
+Teenage Mutant Ninja Turtles - Manhattan Missions (1991)
 Terminal Velocity
 Test Drive 2 - The Duel
 Test Drive III The Passion (1990)
