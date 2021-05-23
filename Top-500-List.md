@@ -236,6 +236,8 @@ Mario and Luigi (2001) (Please Note: I add this to the wish-list, because I can 
 Martian Memorandum (1991) - [Tex Murphy Series]
 Master Levels for DOOM II (1995)
 Master of Magic (1994)
+Math Rescue (1992)
+Math Rescue Plus (1992)
 MAX - Mechanzied Assault and Exploration (1996)
 Mega Man 3 - The Robots are Revolting (1992)
 MegaTraveller 1 - The Zhodani Conspiracy (1990)
@@ -417,6 +419,8 @@ Where in the USA is Carmen Sandiego Deluxe (1994)
 Windwalker
 Wishbringer (1985)
 Wolf
+Word Rescue (1992)
+Word Rescue Plus (1993)
 World Circuit (1992) - [Formula One Grand Prix]
 Worlds of Ultima: The Savage Empire
 Wreckin Crew (Test First)
