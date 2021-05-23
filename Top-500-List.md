@@ -1,20 +1,5 @@
 ```txt
 -----------------------------------
-Add: cognitivegears
------------------------------------
-
-Codename ICEMAN (1989)
-Companions of Xanth (1993)
-Fire Hawk - Thexder - The Second Contact (1990)
-Hunt for Red October, The (1990)
-Lode Runner (1983)
-Pinball Construction Set (1985)
-Rogue (1983)
-Test Drive III The Passion (1990)
-Thexder (1987)
-
-
------------------------------------
 Check/Add: meauxdal
 -----------------------------------
 Microsoft Flight Simulator (v4.0) (1989) - [5.1 already present, 4.0b may run better]
@@ -164,9 +149,11 @@ Chronicles of the Sword (1996)
 Chuck Yeager's Air Combat (1991)
 Circle of Blood (1996) - [Broken Sword: The Shadow of the Templars]
 Circuit's Edge (1990)
+Codename ICEMAN (1989)
+Comanche: Maximum Overkill (?)
+Companions of Xanth (1993)
 Conquest of the New World Deluxe (1997)
 Conquests of the Longbow - The Legend of Robin Hood (1991)
-Comanche: Maximum Overkill (?)
 Crusader - No Regret (1996)
 Crusader - No Remorse (1995)
 CyberMage - Darklight Awakening (1995)
@@ -199,6 +186,7 @@ Fade to Black (1995)
 Fallout (1997)
 Fallout 2 (?)
 Fast Attack High Tech Submarine Warfare (1996)
+Fire Hawk - Thexder - The Second Contact (1990)
 Flashback - The Quest for Identity (1993)
 Flight of the Amazon Queen (1995)
 Future Wars (1989)
@@ -215,6 +203,7 @@ Heretic - Shadow of the Serpent Riders (1996)
 Historyline 1914-1918 (1992)
 Hitchhiker's Guide to the Galaxy, The (1984)
 Hockey League Simulator II (1992)
+Hunt for Red October, The (1990)
 I Have No Mouth and I Must Scream (1995)
 Indianapolis 500 The Simulation (1989)
 IndyCar Racing (1993)
@@ -240,6 +229,7 @@ Lighthouse - The Dark Being (1996)
 Lion (1995)
 Lion King, The (1994)
 Litil Divil (1993)
+Lode Runner (1983)
 Lost Treasures of Infocom vol. I & II (provides Zork I-III and many other text adventures) - [missing from eXoDOS?]
 Lost Vikings, The (1993)
 Lychnis (1994)
@@ -270,6 +260,7 @@ Nuclear War (1989)
 Omega (1989)
 One Must Fall 2097 (1994)
 Overkill (1992)
+Pinball Construction Set (1985)
 Pinball Dreams (1992)
 Pinball Dreams II (1994)
 Pinball Fantasies (1992)
@@ -290,6 +281,7 @@ Race Drivin' (1992)
 Rally Sport (1996)
 Rise of the Dragon (1990)
 Robinson's Requiem (1994)
+Rogue (1983)
 Rusty (1993) (originally a PC-88 game ported to DOS, in the mold of the original Castlevania games)
 RollerCoaster Tycoon 2 (?)
 Sango Fighter (1993)
@@ -344,6 +336,8 @@ Superhero League of Hoboken (1994)
 Teenage Mutant Ninja Turtles: Manhattan Missions
 Terminal Velocity
 Test Drive 2 - The Duel
+Test Drive III The Passion (1990)
+Thexder (1987)
 The Cycles: International Grand Prix Racing
 The Even More! Incredible Machine
 The Games: Summer Challenge
