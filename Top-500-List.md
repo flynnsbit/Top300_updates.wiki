@@ -14,7 +14,7 @@ Add: Please Add Suggestions Here...
 
 
 --------------------------------------------
-Add: New Top 500 Add-On List (Do Not Edit)
+Add: New Top 500 Add-On List (DO NOT EDIT)
 --------------------------------------------
 11th Hour, The (1995)
 4-D Boxing (1991)
@@ -523,7 +523,7 @@ Zork Zero - The Revenge of Megaboz (1988)
 # Original List:
 ```txt
 --------------------------------------------
-Top 300 Original List (Do Not Edit)
+Top 300 Original List (DO NOT EDIT)
 --------------------------------------------
 1830 Railroads and Robber Barons (1995)
 1869 (1992)
@@ -833,7 +833,7 @@ Zork III - The Dungeon Master (1982)
 # Remove:
 ```txt
 --------------------------------------------
-REMOVE: Games That Need Removed (Do Not Edit)
+REMOVE: Games That Need Removed (DO NOT EDIT)
 --------------------------------------------
 Fallout (1990)
 Discworld 2
