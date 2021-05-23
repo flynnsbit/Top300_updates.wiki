@@ -260,6 +260,7 @@ Monster Bash (1993)
 Monuments of Mars (1991)
 Mystic Towers (1994)
 NAM (1998)
+Nemesis - The Wizardry Adventure (1996)
 NHL 95 (1994)
 NHL 96 (1995)
 Nightmare on Elm Street, A (1989)
@@ -430,7 +431,7 @@ Xenon 1
 Xenon 2
 Xmas Lemmings (1991)
 Xmas Lemmings 1992 (1992)
-Wacky Wheels
+Wacky Wheels (1994)
 Warlords II or Warlords II Deluxe (by SSG)
 WaxWorks (1992)
 Wayne Gretzky Hockey 3
