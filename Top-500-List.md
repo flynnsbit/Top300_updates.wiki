@@ -336,6 +336,8 @@ Terminator 2029, The - Deluxe CD Edition (1994)
 Test Drive (1987)
 Test Drive II - The Collection (1990)
 Test Drive III The Passion (1990)
+Tetris Gold (1993)
+Tetris Gold Professional (1998)
 Theme Park Mystery (1990)
 Thexder (1987)
 The Cycles: International Grand Prix Racing
