@@ -202,6 +202,7 @@ Jones in the Fast Lane (Enhanced CD-ROM) (1992)
 Karateka (1986)
 KGB (1992)
 KKND - Krush, Kill 'N' Destroy (1997)
+Knights of Xentar (1994)
 Labyrinth of Time (1993)
 Lamborghini - American Challenge (1992) - [Crazy Cars III]
 Laura Bow 1 - The Colonel's Bequest (1989)
