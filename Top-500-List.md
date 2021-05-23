@@ -338,6 +338,7 @@ Terminal Velocity
 Test Drive (1987)
 Test Drive II - The Collection (1990)
 Test Drive III The Passion (1990)
+Theme Park Mystery (1990)
 Thexder (1987)
 The Cycles: International Grand Prix Racing
 The Even More! Incredible Machine
