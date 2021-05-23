@@ -98,6 +98,7 @@ Deathtrack (1989)
 Defender of the Crown CD-ROM (1987)
 Deja Vu: A Nightmare Comes True (1985)
 Deja Vu II: Lost in Las Vegas (1988)
+Dig, The (1995)
 Disney's Aladdin (1994)
 Disney's Duck Tales - The Quest for Gold (1990)
 Dragon's Lair (1993)
@@ -384,10 +385,11 @@ Wreckin Crew (Test First)
 WWF Wrestlemania (1992)
 WWF WrestleMania - The Arcade Game (1995)
 Z (1996)
-Zak McKracken and the Alien Mindbenders
-Zone 66
-Zool 1
-Zool 2
+Zak McKracken and the Alien Mindbenders (1988)
+Zak McKracken and the Alien Mindbenders Enhanced (1988)
+Zone 66 (1993)
+Zool (1993)
+Zool 2 (1994)
 
 ```
 
