@@ -54,6 +54,8 @@ Blockout (1989)
 Blood (1997)
 Bloodnet (1993)
 Bop'N Wrestle (1986)
+Black Cauldron, The (1986)
+Black Cauldron, The - Point and Click (2010)
 Blue Force (1993)
 Bomberman (1992) - [Dyna Blaster]
 Boot, Das - German U-Boat Simulation (1990)
