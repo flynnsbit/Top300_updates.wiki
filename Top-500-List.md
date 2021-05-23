@@ -364,6 +364,9 @@ T.F.X.
 Tony LaRussa Baseball II (w/ 1992 Players, Stadium, Fantasy Draft expansions)
 Toonstruck
 Track Attack (Test First)
+Transylvania (1986)
+Transylvania 2 - The Crimson Crown (1986)
+Transylvania 3 - Vanquish the Night (1990)
 TV Sports: BasketBall
 Times of Lore
 Ultima: Worlds of Adventure 2: Martian Dreams
