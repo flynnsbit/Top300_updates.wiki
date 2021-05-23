@@ -163,6 +163,8 @@ Hugo II: Whodunit? (1991) - [Hugo 2 - Whodunit (1991).zip]
 Hugo III: Jungle of Doom! (1992) - [Hugo 3 - Jungle of Doom (1992).zip]
 Hunt for Red October, The (1990)
 I Have No Mouth and I Must Scream (1995)
+Indiana Jones in Revenge of the Ancients (1987)
+Indiana Jones and the Last Crusade - The Action Game (1989)
 Indianapolis 500 The Simulation (1989)
 IndyCar Racing (1993)
 Island of Dr. Brain (1992)
