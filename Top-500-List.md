@@ -13,14 +13,12 @@ Slam City with Scottie Pippen (1995)
 
 
 
-Geisha (1990)
-Gold Rush! (1988)
-Hell: A Cyberpunk Thriller (1994)
-Hoyle Official Book of Games - Volume 1 (1989)
-Hugo's House of Horrors (1990)
-Hugo II: Whodunit? (1991) - [Hugo 2 - Whodunit (1991).zip]
-Hugo III: Jungle of Doom! (1992) - [Hugo 3 - Jungle of Doom (1992).zip]
-James Bond 007: The Stealth Affair (1990)
+
+
+
+
+
+
 Jones in the Fast Lane (Enhanced CD-ROM) (1992)
 Lode Runner Live (1995)
 Lost in Time (1993)
@@ -178,25 +176,33 @@ Flashback - The Quest for Identity (1993)
 Flight of the Amazon Queen (1995)
 Freddy Pharkas Frontier Pharmacist (1993)
 Future Wars (1989)
+Geisha (1990)
 Genewars (1996)
 Gladiator (1995)
 God of Thunder (1993)
 Gods (1991)
 Golden Axe (1990)
+Gold Rush! (1988)
 Grand Prix 2 (1995)
 Grand Theft Auto (1997)
 Gunship 2000 (CD-ROM Edition) (1993)
 HardBall III (1992)
 Harvester (1996)
+Hell: A Cyberpunk Thriller (1994)
 Heretic - Shadow of the Serpent Riders (1996)
 Historyline 1914-1918 (1992)
 Hitchhiker's Guide to the Galaxy, The (1984)
 Hockey League Simulator II (1992)
+Hoyle Official Book of Games - Volume 1 (1989)
+Hugo's House of Horrors (1990)
+Hugo II: Whodunit? (1991) - [Hugo 2 - Whodunit (1991).zip]
+Hugo III: Jungle of Doom! (1992) - [Hugo 3 - Jungle of Doom (1992).zip]
 Hunt for Red October, The (1990)
 I Have No Mouth and I Must Scream (1995)
 Indianapolis 500 The Simulation (1989)
 IndyCar Racing (1993)
 It Came from the Desert (1990)
+James Bond 007: The Stealth Affair (1990)
 Jazz Jackrabbit - Holiday Hare 1994 (1994)
 Jazz Jackrabbit - Holiday Hare 1995 (1995)
 KGB (1992)
@@ -229,6 +235,7 @@ Maniac Mansion Enhanced (1988)
 Mario and Luigi (2001) (Please Note: I add this to the wish-list, because I can see it in the "Remove" list..)
 Martian Memorandum (1991) - [Tex Murphy Series]
 Master of Magic (1994)
+Mega Man 3 - The Robots are Revolting (1992)
 MegaTraveller 1 - The Zhodani Conspiracy (1990)
 MegaTraveller 2 - Quest for the Ancients (1991)
 Menzoberranzan (1994)
