@@ -298,7 +298,6 @@ Sim Golf (?)
 Sim Tower (?)
 Simon the Sorcerer (1993)
 Simon the Sorcerer II - The Lion, the Wizard and the Wardrobe (1995)
-
 Simpsons Arcade Game, The (1991)
 Simpsons, The - Bart's House of Weirdness (1991)
 Simpsons, The - Bart vs. the Space Mutants (1991)
