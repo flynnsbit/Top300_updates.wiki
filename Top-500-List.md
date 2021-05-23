@@ -48,6 +48,7 @@ BattleTech - The Crescent Hawk's Inception (1988)
 BattleTech - The Crescent Hawk's Revenge (1990)
 Beneath a Steel Sky (1994)
 Betrayal at Krondor (1993)
+Beyond Zork - The Coconut of Quendor (1987)
 Bio Menace (1993)
 Blade Runner (Westwood)
 Blockout (1989)
@@ -396,6 +397,8 @@ Zak McKracken and the Alien Mindbenders Enhanced (1988)
 Zone 66 (1993)
 Zool (1993)
 Zool 2 (1994)
+Zork Nemesis (1996)
+Zork Zero - The Revenge of Megaboz (1988)
 
 ```
 
