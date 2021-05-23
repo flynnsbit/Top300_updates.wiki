@@ -440,6 +440,7 @@ Wacky Wheels (1994)
 Warlords II or Warlords II Deluxe (by SSG)
 WaxWorks (1992)
 Wayne Gretzky Hockey 3
+Ween - The Prophecy (1993)
 Where in Space is Carmen Sandiego (1993)
 Where in Time is Carmen Sandiego (1989)
 Where in the USA is Carmen Sandiego Deluxe (1994)
