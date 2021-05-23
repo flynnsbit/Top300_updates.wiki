@@ -2,16 +2,8 @@
 --------------------------------------------
 Add: Please Add Suggestions Here...
 --------------------------------------------
-Sleepwalker (1993)
-Soccer Kid (1994)
-Space Ace II - Borf's Revenge (1991)
-Space Invaders (1995)
-Spelunker (1991)
-Spiritual Warfare (1993)
-Tunnel B1 (1996)
-Where Time Stood Still (1987)
-Ys - The Vanished Omens (1989)
-Ys II Special (1997)
+
+
 
 
 
@@ -407,15 +399,19 @@ SkyRoads (1993)
 SkyRoads Xmas Special (1994)
 Slam City with Scottie Pippen (1995)
 Slam 'N Jam '96 featuring Magic N Kareem (1997)
+Sleepwalker (1993)
 Slicks n Slide (1993)
 Slipstream 5000 (1995)
 Slordax - The Unknown Enemy (1991)
+Soccer Kid (1994)
 Solar Winds - Galaxy (1993)
 Solar Winds - The Escape (?)
 Soldiers of Fortune (1994) [The Chaos Engine]
 Sorcerer (1984)
 Space Ace (1994)
+Space Ace II - Borf's Revenge (1991)
 Space Hulk (1993)
+Space Invaders (1995)
 Space Quest - The Lost Chapter (2001)
 Space Quest II - Vohauls Revenge (1987)
 Space Quest III - The Pirates of Pestulon (1989)
@@ -425,6 +421,8 @@ Spellbreaker (1985)
 Spellcasting 101 - Sorcerers Get All the Girls (1990)
 Spellcasting 201 - The Sorcerers Appliance (1991)
 Spellcasting 301 - Spring Break (1992)
+Spelunker (1991)
+Spiritual Warfare (1993)
 Stargoose Warrior (1989)
 Starlord (1993)
 Star Trek Borg (1996)
@@ -474,6 +472,7 @@ Track Attack (Test First)
 Transylvania (1986)
 Transylvania 2 - The Crimson Crown (1986)
 Transylvania 3 - Vanquish the Night (1990)
+Tunnel B1 (1996)
 TV Sports: BasketBall
 Times of Lore
 Ultima 0 - Akalabeth (1980)
@@ -494,6 +493,7 @@ Ween - The Prophecy (1993)
 Where in Space is Carmen Sandiego (1993)
 Where in Time is Carmen Sandiego (1989)
 Where in the USA is Carmen Sandiego Deluxe (1994)
+Where Time Stood Still (1987)
 Windwalker
 Wishbringer (1985)
 Wolf
@@ -505,6 +505,8 @@ Wreckin Crew (Test First)
 WWF Wrestlemania (1992)
 WWF WrestleMania - The Arcade Game (1995)
 Xenophage - Alien BloodSport (1995)
+Ys - The Vanished Omens (1989)
+Ys II Special (1997)
 Z (1996)
 Zak McKracken and the Alien Mindbenders (1988)
 Zak McKracken and the Alien Mindbenders Enhanced (1988)
