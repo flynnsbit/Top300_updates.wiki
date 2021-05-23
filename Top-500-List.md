@@ -343,6 +343,9 @@ Xenon 2
 Wacky Wheels
 Warlords II or Warlords II Deluxe (by SSG)
 Wayne Gretzky Hockey 3
+Where in Space is Carmen Sandiego (1993)
+Where in Time is Carmen Sandiego (1989)
+Where in the USA is Carmen Sandiego Deluxe (1994)
 Windwalker
 Wolf
 World Circuit (1992) - [Formula One Grand Prix]
