@@ -373,6 +373,7 @@ Transylvania 2 - The Crimson Crown (1986)
 Transylvania 3 - Vanquish the Night (1990)
 TV Sports: BasketBall
 Times of Lore
+Ultima 0 - Akalabeth (1980)
 Ultima: Worlds of Adventure 2: Martian Dreams
 Under a Killing Moon - [Tex Murphy Series]
 Uninvited (1986)
