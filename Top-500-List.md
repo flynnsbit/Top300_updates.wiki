@@ -53,6 +53,7 @@ Blade Runner (Westwood)
 Blockout (1989)
 Blood (1997)
 Bloodnet (1993)
+Bop'N Wrestle (1986)
 Blue Force (1993)
 Bomberman (1992) - [Dyna Blaster]
 Boot, Das - German U-Boat Simulation (1990)
@@ -243,6 +244,8 @@ Police Quest 1 - In Pursuit of the Death Angel (1987)
 Police Quest 2 - The Vengeance (1988)
 Police Quest 4 - Open Season (1993)
 Police Quest SWAT (1995)
+Popeye 2 (1992)
+Popeye 3 - WrestleCrazy (1995)
 Privateer (1984)
 Privateer 2 The Darkening (Special Edition) (1996) (may not be possible)
 Pushover (1992)
@@ -372,6 +375,8 @@ Wolf
 World Circuit (1992) - [Formula One Grand Prix]
 Worlds of Ultima: The Savage Empire
 Wreckin Crew (Test First)
+WWF Wrestlemania (1992)
+WWF WrestleMania - The Arcade Game (1995)
 Z (1996)
 Zak McKracken and the Alien Mindbenders
 Zone 66
