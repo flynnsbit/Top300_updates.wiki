@@ -160,6 +160,7 @@ HeXen - Deathkings of the Dark Citadel (1996)
 Historyline 1914-1918 (1992)
 Hitchhiker's Guide to the Galaxy, The (1984)
 Hockey League Simulator II (1992)
+Holiday Lemmings (1993)
 Hoyle Official Book of Games - Volume 1 (1989)
 Hugo's House of Horrors (1990)
 Hugo II: Whodunit? (1991) - [Hugo 2 - Whodunit (1991).zip]
@@ -189,6 +190,7 @@ Leisure Suit Larry 3 - Passionate Patti in Pursuit of the Pulsating Pectorals (1
 Leisure Suit Larry 5 - Passionate Patti Does a Little Undercover Work (1991)
 Leisure Suit Larry 6 - Shape Up or Slip Out (1993)
 Leisure Suit Larry 7 - Love for Sail (1996)
+Lemmings 3D (1995)
 LHX Attack Chopper (1990)
 Liero (1999)
 Lighthouse - The Dark Being (1996)
@@ -237,6 +239,7 @@ Nitemare-3D (1994)
 North and South (1990)
 Norse by Norse West - The Return of the Lost Vikings (1997)
 Nuclear War (1989)
+Oh No! More Lemmings (1992)
 Omega (1989)
 Once Upon A Time - Little Red Riding Hood (1991)
 One Must Fall 2097 (1994)
@@ -385,6 +388,8 @@ Utopia The Creation of a Nation
 Versailles 1685
 Xenon 1
 Xenon 2
+Xmas Lemmings (1991)
+Xmas Lemmings 1992 (1992)
 Wacky Wheels
 Warlords II or Warlords II Deluxe (by SSG)
 WaxWorks (1992)
