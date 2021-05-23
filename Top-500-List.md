@@ -9,11 +9,10 @@ Slam City with Scottie Pippen (1995)
 
 
 
-Duke Nukem's Penthouse Paradise (1997)
-Elvira: Mistress of the Dark (1990)
-Elvira II: The Jaws of Cerberus (1991)
-Fascination (1991)
-Freddy Pharkas Frontier Pharmacist (1993)
+
+
+
+
 Geisha (1990)
 Gold Rush! (1988)
 Hell: A Cyberpunk Thriller (1994)
@@ -151,6 +150,7 @@ Dragon's Lair II - Time Warp (1990)
 Dragon's Lair III - The Curse of Mordread (1992)
 Dreamweb CD (1994)
 Duke Nukem II (1993)
+Duke Nukem's Penthouse Paradise (1997)
 Dungeon Hack (1993)
 Dungeon Keeper (1997)
 Dungeon Master (1989)
@@ -165,14 +165,18 @@ EGATrek (1992)
 Elder Scrolls, The: Arena (1994)
 Elder Scrolls, The: Daggerfall (1996)
 Elite Plus (1991)
+Elvira: Mistress of the Dark (1990)
+Elvira II: The Jaws of Cerberus (1991)
 Ernie's Big Splash (?)
 Fade to Black (1995)
 Fallout (1997)
 Fallout 2 (?)
+Fascination (1991)
 Fast Attack High Tech Submarine Warfare (1996)
 Fire Hawk - Thexder - The Second Contact (1990)
 Flashback - The Quest for Identity (1993)
 Flight of the Amazon Queen (1995)
+Freddy Pharkas Frontier Pharmacist (1993)
 Future Wars (1989)
 Genewars (1996)
 Gladiator (1995)
@@ -678,9 +682,9 @@ Zork III - The Dungeon Master (1982)
 
 # Remove:
 ```txt
------------------------------------
-REMOVE: Games That Need Removed
------------------------------------
+--------------------------------------------
+REMOVE: Games That Need Removed (Do Not Edit)
+--------------------------------------------
 Fallout (1990)
 Discworld 2
 4D Prince of Persia
