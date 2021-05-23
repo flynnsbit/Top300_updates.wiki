@@ -2,7 +2,7 @@
 --------------------------------------------
 Add: Please Add Suggestions Here...
 --------------------------------------------
-Type eXoDOS Game File Titles Here
+Type eXoDOS Game Filenames Here
 
 
 
