@@ -318,7 +318,8 @@ Teenage Mutant Ninja Turtles (1989)
 Teenage Mutant Ninja Turtles II - The Arcade Game (1991)
 Teenage Mutant Ninja Turtles - Manhattan Missions (1991)
 Terminal Velocity
-Test Drive 2 - The Duel
+Test Drive (1987)
+Test Drive II - The Collection (1990)
 Test Drive III The Passion (1990)
 Thexder (1987)
 The Cycles: International Grand Prix Racing
