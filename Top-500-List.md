@@ -63,6 +63,8 @@ Blue Force (1993)
 Bomberman (1992) - [Dyna Blaster]
 Boot, Das - German U-Boat Simulation (1990)
 Brain Dead 13 (1995)
+Brutal Sports Football (1993)
+Bubble Ghost (1988)
 Buck Rogers - Matrix Cubed (1992)
 Buck Rogers - Planet of Zoom (1984)
 Bumpy's Arcade Fantasy (1992)
