@@ -474,35 +474,40 @@ Transylvania (1986)
 Transylvania 2 - The Crimson Crown (1986)
 Transylvania 3 - Vanquish the Night (1990)
 Tunnel B1 (1996)
-TV Sports: BasketBall
-Times of Lore
+TV Sports - Baseball (1990)
+TV Sports - Basketball (1990)
+TV Sports - Boxing (1991)
+TV Sports - Football (1989)
+Times of Lore (1988)
 Ultima 0 - Akalabeth (1980)
-Ultima: Worlds of Adventure 2: Martian Dreams
+Ultima Worlds of Adventure 2 - Martian Dreams (1991)
 Under a Killing Moon - [Tex Murphy Series]
 Uninvited (1986)
-Utopia The Creation of a Nation
-Versailles 1685
-Xenon 1
-Xenon 2
+Utopia - The Creation of a Nation (1991)
+Versailles 1685 (1997)
+Xenon (1988)
+Xenon 2 - Megablast (1990)
 Xmas Lemmings (1991)
 Xmas Lemmings 1992 (1992)
 Wacky Wheels (1994)
-Warlords II or Warlords II Deluxe (by SSG)
+Warlords (1990)
+Warlords II Deluxe (1995) - [A Non-Deluxe Version exists if This Doesn't Work]
 WaxWorks (1992)
-Wayne Gretzky Hockey 3
+Wayne Gretzky Hockey 3 (1992)
+Wayne Gretzky and the NHLPA All-Stars (1995)
 Ween - The Prophecy (1993)
 Where in Space is Carmen Sandiego (1993)
 Where in Time is Carmen Sandiego (1989)
 Where in the USA is Carmen Sandiego Deluxe (1994)
 Where Time Stood Still (1987)
-Windwalker
+Windwalker (1989)
 Wishbringer (1985)
-Wolf
+Wolf (1994)
 Word Rescue (1992)
 Word Rescue Plus (1993)
 World Circuit (1992) - [Formula One Grand Prix]
-Worlds of Ultima: The Savage Empire
-Wreckin Crew (Test First)
+Worlds of Ultima - The Savage Empire (1990)
+Wreckin Crew (1998)
 WWF Wrestlemania (1992)
 WWF WrestleMania - The Arcade Game (1995)
 Xenophage - Alien BloodSport (1995)
