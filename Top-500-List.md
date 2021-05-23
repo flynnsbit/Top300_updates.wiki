@@ -10,18 +10,6 @@ Slam City with Scottie Pippen (1995)
 
 
 
-
-
-
-
-
-
-
-
-
-Jones in the Fast Lane (Enhanced CD-ROM) (1992)
-Lode Runner Live (1995)
-Lost in Time (1993)
 Lure of the Temptress (1992)
 Manhunter 1 - New York (1988)
 Manhunter 2 - San Francisco (1989)
@@ -205,6 +193,7 @@ It Came from the Desert (1990)
 James Bond 007: The Stealth Affair (1990)
 Jazz Jackrabbit - Holiday Hare 1994 (1994)
 Jazz Jackrabbit - Holiday Hare 1995 (1995)
+Jones in the Fast Lane (Enhanced CD-ROM) (1992)
 KGB (1992)
 KKND - Krush, Kill 'N' Destroy (1997)
 Lamborghini - American Challenge (1992) - [Crazy Cars III]
@@ -225,6 +214,8 @@ Lion (1995)
 Lion King, The (1994)
 Litil Divil (1993)
 Lode Runner (1983)
+Lode Runner Live (1995)
+Lost in Time (1993)
 Lost Treasures of Infocom vol. I & II (provides Zork I-III and many other text adventures) - [missing from eXoDOS?]
 Lost Vikings, The (1993)
 Lychnis (1994)
