@@ -280,7 +280,6 @@ Lode Runner (1983)
 Lode Runner Live (1995)
 Lost Eden (1995)
 Lost in Time (1993)
-Lost Treasures of Infocom vol. I & II (provides Zork I-III and many other text adventures) - [missing from eXoDOS?]
 Lost Vikings, The (1993)
 Lure of the Temptress (1992)
 Lychnis (1994)
