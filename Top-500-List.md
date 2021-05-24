@@ -4,9 +4,14 @@ Add: Please Add Suggestions Here...
 --------------------------------------------
 Bubble Dizzy (1993)
 Dizzy - Prince of the Yolkfolk (1993)
+Faces (1990)
 Fantastic Adventures of Dizzy, The (1994)
 Fantasy World Dizzy (1991)
 Magicland Dizzy (1993)
+Tetris (1986)
+Tetris (1987)
+Welltris (1989)
+Wordtris (1992)
 
 
 
