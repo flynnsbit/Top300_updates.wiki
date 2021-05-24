@@ -938,5 +938,6 @@ Street Fighter II (1992)
 Street Fighter II The World Warrior (1993)
 Super Street Fighter II (1996)
 Super Street Fighter II Turbo (1995)
+Worms De Luxe (1994) - [Not from the Worms series - https://www.mobygames.com/game/dos/worms-de-luxe]
 
 ```
