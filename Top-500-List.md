@@ -2,7 +2,11 @@
 --------------------------------------------
 Add: Please Add Suggestions Here...
 --------------------------------------------
-Type eXoDOS Game Filenames Here
+Bubble Dizzy (1993)
+Dizzy - Prince of the Yolkfolk (1993)
+Fantastic Adventures of Dizzy, The (1994)
+Fantasy World Dizzy (1991)
+Magicland Dizzy (1993)
 
 
 
