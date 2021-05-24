@@ -2,12 +2,29 @@
 --------------------------------------------
 Add: Please Add Suggestions Here...
 --------------------------------------------
+Aces Over Europe (1993)
+BAT (1990)
+BAT 2 - The Koshan Conspiracy CD (1992)
 Bubble Dizzy (1993)
 Budokan The Martial Spirit (1989)
+Bumpy's Arcade Fantasy (1992)
+Dark Seed (1992)
 Dizzy - Prince of the Yolkfolk (1993)
 Fantastic Adventures of Dizzy, The (1994)
 Fantasy World Dizzy (1991)
+Fury of the Furries (1993)
+Innocent Until Caught (1993)
+Innocent Until Caught 2 - Presumed Guilty (1995)
+James Pond 2 - Codename - RoboCod (1993)
+Ken's Labyrinth (1993)
 Magicland Dizzy (1993)
+MegaRace (1993)
+MegaRace 2 (1996)
+Prehistorik (1991)
+Prehistorik 2 (1993)
+ShadowCaster (1993)
+Tom and Jerry (1993)
+Veil of Darkness (1993)
 
 
 
