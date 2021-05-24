@@ -257,6 +257,8 @@ Hocus Pocus (1994)
 Holiday Lemmings (1993)
 Hostage Rescue Mission (1989)
 Hoyle Official Book of Games - Volume 1 (1989)
+Hoyle Official Book of Games - Volume 2 (1990)
+Hoyle Official Book of Games - Volume 3 (1991)
 Hugo's House of Horrors (1990)
 Hugo II: Whodunit? (1991) - [Hugo 2 - Whodunit (1991).zip]
 Hugo III: Jungle of Doom! (1992) - [Hugo 3 - Jungle of Doom (1992).zip]
