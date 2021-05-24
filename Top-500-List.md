@@ -2,9 +2,6 @@
 --------------------------------------------
 Add: Please Add Suggestions Here...
 --------------------------------------------
-
-
-
 Budokan The Martial Spirit (1989)
 Bumpy's Arcade Fantasy (1992)
 Dark Seed (1992)
@@ -30,11 +27,8 @@ Veil of Darkness (1993)
 
 
 
-
-
-
 --------------------------------------------
-Add: New Top 500 Add-On List (DO NOT EDIT)
+Add: 701 Add-On List (DO NOT EDIT)
 --------------------------------------------
 3 Skulls of the Toltecs (1996)
 11th Hour, The (1995)
