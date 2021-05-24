@@ -76,6 +76,7 @@ Black Cauldron, The (1986)
 Black Cauldron, The - Point and Click (2010)
 Blue Force (1993)
 Blues Brothers, The (1991)
+Body Slam All-Star Wrestling (1995)
 Bomberman (1992) - [Dyna Blaster]
 Boot, Das - German U-Boat Simulation (1990)
 Boppin' (1994)
