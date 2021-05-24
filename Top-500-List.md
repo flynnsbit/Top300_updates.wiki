@@ -567,6 +567,8 @@ Word Rescue Plus (1993)
 World Circuit (1992) - [Formula One Grand Prix]
 Worlds of Ultima - The Savage Empire (1990)
 Wreckin Crew (1998)
+WWF European Rampage (1992)
+WWF in Your House (1996)
 WWF Wrestlemania (1992)
 WWF WrestleMania - The Arcade Game (1995)
 Xenophage - Alien BloodSport (1995)
