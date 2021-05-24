@@ -3,6 +3,7 @@
 Add: Please Add Suggestions Here...
 --------------------------------------------
 Bubble Dizzy (1993)
+Budokan The Martial Spirit (1989)
 Dizzy - Prince of the Yolkfolk (1993)
 Fantastic Adventures of Dizzy, The (1994)
 Fantasy World Dizzy (1991)
