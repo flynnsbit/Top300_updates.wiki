@@ -217,8 +217,14 @@ Drascula - The Vampire Strikes Back (1996)
 Dreamweb CD (1994)
 Drug Wars (1994)
 Druid - Daemons of the Mind (1995)
+Duke 3D Mania (1997)
+* Duke Caribbean - Life's A Beach (1997) - [Duke Nukem 3D/Atomic Edition Expansion Pak]
+* Duke it out in D.C. (1997) - [Duke Nukem 3D/Atomic Edition Expansion Pak]
+Duke It's Zero Hour (1997)
+* Duke - Nuclear Winter (1997) - [Duke Nukem 3D/Atomic Edition Expansion Pak]
 * Duke Nukem II (1993)
-* Duke Nukem's Penthouse Paradise (1997)
+* Duke Nukem's Penthouse Paradise (1997) - [Duke Nukem 3D/Atomic Edition Add-On]
+Duke!ZONE II (1997)
 Dungeon Hack (1993)
 Dungeon Keeper (1997)
 Dungeon Master (1989)
