@@ -1,6 +1,6 @@
 ```txt
 ---------------------------------------------------------
-ADD: Please Add Game Suggestions Here (eXoDOS Filename)
+ADD: Please Add TOP 500 Game Suggestions Here...
 ---------------------------------------------------------
 
 
