@@ -475,7 +475,7 @@ Man Enough (1994)
 * Maniac Mansion Enhanced (1988)
 Marble Madness (1986)
 Marco Polo (1995)
-Mario and Luigi (2001) (Please Note: I add this to the wish-list, because I can see it in the "Remove" list..)
+* Mario and Luigi (2001)
 * Mario's Early Years Collection (1994)
 * Mario is Missing! Deluxe (1993)
 Martian Memorandum (1991) - [Tex Murphy Series]
