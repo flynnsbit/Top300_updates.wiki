@@ -970,7 +970,6 @@ Wolf (1994)
 Word Munchers (1990)
 Word Rescue (1992)
 Word Rescue Plus (1993)
-World of Aden - Entomorph - Plague of the Darkfall (?)
 World of Aden - Thunderscape (1995)
 World Championship Soccer (1991)
 World Circuit (1992) - [Formula One Grand Prix]
