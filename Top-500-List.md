@@ -792,6 +792,7 @@ Star Trek Borg (1996)
 Star Trek Deep Space 9 - Harbinger (1995)
 Star Trek The Next Generation - A Final Unity (1995)
 Star Trek - Strategic Operations Simulator (1983)
+Star Wars - Making Magic (1996) - [Bonus Disc For TIE Fighter Collector's CD-ROM]
 Steel Panthers (1995)
 Steel Panthers II - Modern Battles (1996)
 Steel Panthers III - Brigade Command (1939-1999) (1997)
