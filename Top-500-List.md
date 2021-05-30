@@ -1,6 +1,6 @@
 ```txt
 ---------------------------------------------------------
-ADD: Top 500 Community Picked Wish-List (New Games)
+ADD: Top 500 DOS Community Picked Wish-List (New Games)
 ---------------------------------------------------------
 * 3 Skulls of the Toltecs (1996)
 * 11th Hour, The (1995)
@@ -297,7 +297,7 @@ ADD: Top 500 Community Picked Wish-List (New Games)
 
 
 ---------------------------------------------------------
-ADD: Top 1001 eXoDOS Master Wish-List
+ADD: Top eXoDOS Master List
 ---------------------------------------------------------
 3D Lemmings Winterland (1995)
 4-D Boxing (1991)
