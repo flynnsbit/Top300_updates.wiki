@@ -1140,7 +1140,7 @@ Constructor (1997)
 Cosmo's Cosmic Adventure - Forbidden Planet (1992)
 Crystal Caves (1991)
 D-Generation (1991)
-Detroit
+Detroit (1993)
 DOOM (1993)
 DOOM II (1994)
 Dangerous Dave in the Haunted Mansion (1991)
