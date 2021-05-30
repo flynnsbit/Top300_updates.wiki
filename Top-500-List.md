@@ -1,6 +1,6 @@
 ```txt
 ---------------------------------------------------------
-ADD: Top 500 DOS Community Picked Wish-List (New Games)
+ADD: Top 500 DOS Community Picked Add-On List (New Games)
 ---------------------------------------------------------
 * 3 Skulls of the Toltecs (1996)
 * 11th Hour, The (1995)
