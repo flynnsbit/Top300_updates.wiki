@@ -298,7 +298,7 @@ ADD: Top 500 DOS Community Picked Wish-List (New Games)
 
 
 ---------------------------------------------------------
-ADD: Top eXoDOS Master List
+MASTER LIST: Top eXoDOS Game Master List
 ---------------------------------------------------------
 3D Lemmings Winterland (1995)
 4-D Boxing (1991)
