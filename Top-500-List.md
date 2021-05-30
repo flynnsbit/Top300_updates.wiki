@@ -4,7 +4,7 @@ ADD: Top 500 DOS Community Picked Wish-List (New Games)
 ---------------------------------------------------------
 * 3 Skulls of the Toltecs (1996)
 * 11th Hour, The (1995)
-* Advanced Civilization (1995) - [Expansion to Sid Meier's Civilization]
+* Advanced Civilization (1995) - [Expansion Pak For Sid Meier's Civilization]
 * Adventures of Willy Beamish, The (1991)
 * Alien Breed (1993)
 * Alien Breed - Tower Assault (1994)
@@ -56,7 +56,7 @@ ADD: Top 500 DOS Community Picked Wish-List (New Games)
 * Crazy Nick's Software Picks (1993)
 * Cruise for a Corpse (1991)
 * Crusader - No Remorse (1995)
-* Cryptic Passage for Blood (1997)
+* Cryptic Passage for Blood (1997) - [Expansion Pak For Blood]
 * Cyberia (1994)
 * Cyberia 2 - Resurrection (1995)
 * D (1995)
