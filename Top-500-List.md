@@ -274,7 +274,7 @@ ADD: Top 500 DOS Community Picked Add-On List (New Games)
 * Troll's Tale (1984)
 * Turbo Out Run (1990)
 * Twinsen's Odyssey (1997)
-* Under a Killing Moon - [Tex Murphy Series]
+* Under a Killing Moon (1994) - [Tex Murphy Series]
 * Uninvited (1986)
 * Versailles 1685 (1997)
 * Voyeur (1994)
