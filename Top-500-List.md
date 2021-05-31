@@ -146,6 +146,7 @@ ADD: Top 500 DOS Community Picked Add-On List (New Games)
 * Lost Episodes of Doom, The (1995) - [DOOM/Ultimate DOOM Expansion Pak]
 * Lost Vikings, The (1993)
 * Lure of the Temptress (1992)
+* Magic and Mayhem for Heretic (1995) - [Heretic Expansion Pak]
 * Manhole, The - New and Enhanced (1992)
 * Manhunter 1 - New York (1988)
 * Manhunter 2 - San Francisco (1989)
