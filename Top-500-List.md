@@ -1520,7 +1520,7 @@ Zork III - The Dungeon Master (1982)
 ---------------------------------------------------------
 REMOVE: Games To Remove (DO NOT EDIT)
 ---------------------------------------------------------
-Fallout (1990)
+Fallout (1990) - [Incorrect Fallout Game]
 Discworld 2
 4D Prince of Persia
 Arkanoid II
