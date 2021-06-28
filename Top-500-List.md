@@ -150,7 +150,6 @@ ADD: Top 500 DOS Community Picked Add-On List (New Games)
 * Manhunter 2 - San Francisco (1989)
 * Maniac Mansion (1987)
 * Maniac Mansion Enhanced (1988)
-* Mario and Luigi (2001)
 * Mario's Early Years Collection (1994)
 * Mario is Missing! Deluxe (1993)
 * Martian Memorandum (1991) - [Tex Murphy Series]
