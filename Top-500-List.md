@@ -296,7 +296,9 @@ ADD: Top 500 DOS Community Picked Add-On List (New Games)
 
 
 ---------------------------------------------------------
+---------------------------------------------------------
 MASTER LIST: Top eXoDOS Game Master List
+---------------------------------------------------------
 ---------------------------------------------------------
 3D Lemmings Winterland (1995)
 4-D Boxing (1991)
@@ -1193,10 +1195,13 @@ Zool (1993)
 Zool 2 (1994)
 Zoop (1995)
 
-Original List:
+
+
 
 ---------------------------------------------------------
+---------------------------------------------------------
 TOP 300 DOS GAMES (v0.7.8)
+---------------------------------------------------------
 ---------------------------------------------------------
 1830 Railroads and Robber Barons (1995)
 1869 (1992)
@@ -1414,7 +1419,7 @@ Screamer (1995)
 Secret of Monkey Island, The (1990)
 Serf City - Life is Feudal (1994)
 Settlers II, The (Gold Edition) (1997)
-* Shadow Warrior (1997)
+Shadow Warrior (1997)
 Shadowgate (1987)
 Silent Hunter (1996)
 SimCity (1989)
@@ -1515,10 +1520,13 @@ Zork I - The Great Underground Empire (1980)
 Zork II - The Wizard of Frobozz (1981)
 Zork III - The Dungeon Master (1982)
 
-Remove:
+
+
 
 ---------------------------------------------------------
+---------------------------------------------------------
 REMOVE: Games To Remove (DO NOT EDIT)
+---------------------------------------------------------
 ---------------------------------------------------------
 Fallout (1990) - [Incorrect Fallout Game]
 Discworld 2
