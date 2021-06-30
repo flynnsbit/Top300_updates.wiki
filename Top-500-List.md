@@ -1202,6 +1202,21 @@ Zoop (1995)
 TOP 300 DOS GAMES (v0.7.8)
 ---------------------------------------------------------
 ---------------------------------------------------------
+//////////  Arkanoid II - Revenge of Doh (1989) - [MISSING or REMOVED]
+//////////  Battle Isle 2 (1993) - [MISSING or REMOVED]
+//////////  Dark Sun - Shattered Lands (1993) - [MISSING or REMOVED]
+//////////  Deadline (1982) - [MISSING or REMOVED]
+//////////  FIFA International Soccer (1994) - [MISSING or REMOVED]
+//////////  FIFA Soccer 96 (1995) - [MISSING or REMOVED]
+//////////  FIFA Soccer 97 (1996) - [MISSING or REMOVED]
+//////////  Goblins 3 (1993) - [MISSING or REMOVED]
+//////////  Horde, The (1994) - [MISSING or REMOVED]
+//////////  Incredible Machine, The (1993) - [MISSING or REMOVED]
+//////////  Network Q RAC Rally (1994) - [MISSING or REMOVED]
+//////////  PGA Tour 96 (1995) - [MISSING or REMOVED]
+//////////  Trog! (1990) - [MISSING or REMOVED]
+//////////  Turrican II the final fight (1991) - [MISSING or REMOVED]
+//////////  X-COM - Apocalypse (1997) - [MISSING or REMOVED]
 1830 Railroads and Robber Barons (1995)
 1869 (1992)
 2400 AD (1988)
@@ -1220,11 +1235,9 @@ Alone in the Dark (1992)
 Amberstar (1992)
 Arkanoid (1988)
 ARSENAL Taste the Power (1998)
-//////////  Arkanoid II - Revenge of Doh (1989) - [MISSING or REMOVED]
 Artman's Goplanes! (1997)
 Ascendancy (1995)
 Battle Isle (1991)
-//////////  Battle Isle 2 (1993) - [MISSING or REMOVED]
 Beyond Wolfenstein 2 - Special Edition v3.0 (2001)
 Bioforge (1995)
 Blackthorne (1994)
@@ -1260,9 +1273,7 @@ D-Generation (1991)
 Detroit (1993)
 Dangerous Dave in the Haunted Mansion (1991)
 Dangerous Dave's Risky Rescue (1993)
-//////////  Dark Sun - Shattered Lands (1993) - [MISSING or REMOVED]
 Dark Sun II - Wake of the Ravager (1994)
-//////////  Deadline (1982) - [MISSING or REMOVED]
 Death Rally (1996)
 Demon Gate - 666 New Levels for Doom and Doom II (1995)
 Descent (1995)
@@ -1288,9 +1299,6 @@ Extreme Pinball (1995)
 Eye of the Beholder (1991)
 Eye of the Beholder II - The Legend of Darkmoon (1991)
 Eye of the Beholder III - Assault on Myth Drannor (1993)
-//////////  FIFA International Soccer (1994) - [MISSING or REMOVED]
-//////////  FIFA Soccer 96 (1995) - [MISSING or REMOVED]
-//////////  FIFA Soccer 97 (1996) - [MISSING or REMOVED]
 Falcon 3.0 (1991)
 Fantasy General (1996)
 Final DOOM (1996)
@@ -1304,7 +1312,6 @@ Games, The - Winter Challenge (1991)
 Ghosts 'N Goblins (1987)
 Gobliiins 1 (1991)
 Gobliins 2 (1992)
-//////////  Goblins 3 (1993) - [MISSING or REMOVED]
 Grand Prix 2 (1995)
 Heimdall (1992)
 Heretic (1994)
@@ -1312,8 +1319,6 @@ Heroes of Might and Magic (1995)
 Heroes of Might and Magic II (Deluxe Edition) (1998)
 Hexen - Beyond Heretic (1995)
 Hi-Octane (1995)
-//////////  Horde, The (1994) - [MISSING or REMOVED]
-//////////  Incredible Machine, The (1993) - [MISSING or REMOVED]
 Incredible Machine 2, The (1994)
 Indiana Jones and the Fate of Atlantis (1992)
 Indiana Jones and The Fate of Atlantis - The Action Game (1992)
@@ -1372,7 +1377,6 @@ Mortal Kombat II (1994)
 Mortal Kombat Trilogy (1997)
 NASCAR Racing (1994)
 NASCAR Racing 2 (1996)
-//////////  Network Q RAC Rally (1994) - [MISSING or REMOVED]
 Oddworld - Abe's Oddysee (1997)
 On the Ball (1993)
 One Must Fall 2097 (1994)
@@ -1383,7 +1387,6 @@ Out of This World (1991)
 Pac-in-Time (1994)
 Panzer General (1994)
 PC Bert (1997)
-//////////  PGA Tour 96 (1995) - [MISSING or REMOVED]
 PGA Tour Golf (1990)
 PGA Tour Golf 486 (1994)
 Phantasmagoria (1995)
@@ -1469,8 +1472,6 @@ Torin's Passage (1995)
 Transport Tycoon (1994)
 Transport Tycoon Deluxe (1995)
 Troddlers (1993)
-//////////  Trog! (1990) - [MISSING or REMOVED]
-//////////  Turrican II the final fight (1991) - [MISSING or REMOVED]
 Trolls (1992)
 Tyrian (1995)
 Tyrian 2000 (1999)
@@ -1510,7 +1511,6 @@ Wolfenstein 3D (1992)
 Worms De Luxe (1994)
 Worms United (1996) - [Includes Worms and Worms: Reinforcements]
 WormWars 3 (2006)
-//////////  X-COM - Apocalypse (1997) - [MISSING or REMOVED]
 X-COM - Terror from the Deep (1995)
 X-COM - UFO Defense (1994)
 Xargon (1993)
