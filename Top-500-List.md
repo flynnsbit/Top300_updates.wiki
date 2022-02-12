@@ -258,6 +258,7 @@ ADD: Top 500 DOS Community Picked Add-On List (New Games)
 * Under a Killing Moon (1994) - [Tex Murphy Series]
 * Uninvited (1986)
 * Versailles 1685 (1997)
+* Virtual Pool (1995)
 * Voyeur (1994)
 * Voyeur 2 (1996)
 * Wacky Wheels (1994)
